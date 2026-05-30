@@ -1,0 +1,23 @@
+// ./src/tool_mode_define.h
+#define TCFG_APP_BT_EN 0 // 蓝牙模式(蓝牙音乐才打开)
+#define TCFG_APP_MUSIC_EN 0 // 音乐模式(U盘/SD卡)
+#define TCFG_APP_LINEIN_EN 0 // LINEIN模式
+#define TCFG_APP_FM_EN 0 // FM模式
+#define TCFG_APP_SPDIF_EN 0 // SPDIF模式
+#define TCFG_APP_PC_EN 0 // PC模式
+#define TCFG_APP_RECORD_EN 0 // 录音模式
+#define TCFG_MIC_EFFECT_ENABLE 0 // 混响使能
+#define TCFG_MIC_DODGE_EN 0 // 闪避使能
+#define TCFG_MIC_VOICE_CHANGER_ENABLE 0 // 变声使能
+#define AUDIO_VOCAL_REMOVE_EN 0 // 人声消除使能
+#define MIC_EFFECT_SAMPLERATE 16000 // mic采样率
+#define TCFG_DEC_ID3_V2_ENABLE 1 // ID3_V2
+#define TCFG_DEC_ID3_V1_ENABLE 1 // ID3_V1
+#define FILE_DEC_REPEAT_EN 0 // 无缝循环播放
+#define FILE_DEC_DEST_PLAY 0 // 指定时间播放
+#define FILE_DEC_AB_REPEAT_EN 0 // AB点复读
+#define TCFG_DEC_DECRYPT_ENABLE 0 // 加密文件播
+#define TCFG_DEC_DECRYPT_KEY 0x12345678 // 加密KEY
+#define MUSIC_PLAYER_CYCLE_ALL_DEV_EN 1 // 循环播放模式是否循环所有设备
+#define MUSIC_PLAYER_PLAY_FOLDER_PREV_FIRST_FILE_EN 0 // 切换文件夹播放时从第一首歌开始
+#define TWFG_APP_POWERON_IGNORE_DEV 4000 // 设备忽略时间（单位：ms）

@@ -1,0 +1,1743 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="byle_sdk" />
+		<Option compiler="pi32v2_r3_lto_compiler" />
+		<Build>
+			<Target title="Release">
+				<Option output="byletools/out.bin" prefix_auto="0" extension_auto="0" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="pi32v2_r3_lto_compiler" />
+				<Option projectCompilerOptionsRelation="2" />
+				<Option projectIncludeDirsRelation="2" />
+				<Compiler>
+					<Add option="-flto" />
+					<Add option="-Wundef" />
+					<Add option="-w" />
+					<Add option="-g" />
+					<Add option="-Wuninitialized" />
+					<Add option="-Wno-invalid-noreturn" />
+					<Add option="-fno-common" />
+					<Add option="-integrated-as" />
+					<Add option="-Oz" />
+					<Add option="-fallow-pointer-null" />
+					<Add option="-fprefer-gnu-section" />
+					<Add option="-Wno-shift-negative-value" />
+					<Add option="-fms-extensions" />
+					<Add option="-DSUPPORT_MS_EXTENSIONS" />
+					<Add option="-DCONFIG_PRINT_IN_MASK" />
+					<Add option="-DCONFIG_RELEASE_ENABLE" />
+					<Add option="-DCONFIG_EQ_SUPPORT_ASYNC" />
+					<Add option="-DCONFIG_FREE_RTOS_ENABLE" />
+					<Add option="-DSUPPORT_BLUETOOTH_PROFILE_RELEASE" />
+					<Add option="-DCONFIG_SOUNDBOX" />
+					<Add option="-DEVENT_HANDLER_NUM_CONFIG=2" />
+					<Add option="-DEVENT_TOUCH_ENABLE_CONFIG=0" />
+					<Add option="-DEVENT_POOL_SIZE_CONFIG=256" />
+					<Add option="-DCONFIG_EVENT_KEY_MAP_ENABLE=0" />
+					<Add option="-DTIMER_POOL_NUM_CONFIG=15" />
+					<Add option="-DAPP_ASYNC_POOL_NUM_CONFIG=0" />
+					<Add option="-DVFS_ENABLE=1" />
+					<Add option="-DUSE_SDFILE_NEW=1" />
+					<Add option="-DSDFILE_STORAGE=1" />
+					<Add option="-DVFS_FILE_POOL_NUM_CONFIG=1" />
+					<Add option="-DFS_VERSION=0x020001" />
+					<Add option="-DFATFS_VERSION=0x020101" />
+					<Add option="-DSDFILE_VERSION=0x020000" />
+					<Add option="-DVM_MAX_SIZE_CONFIG=64*1024" />
+					<Add option="-DVM_ITEM_MAX_NUM=256" />
+					<Add option="-DCONFIG_TWS_ENABLE" />
+					<Add option="-DCONFIG_SOUNDBOX_CASE_ENABLE" />
+					<Add option="-DCONFIG_LITE_AEC_ENABLE=0" />
+					<Add option="-DAUDIO_REC_POOL_NUM=1" />
+					<Add option="-DAUDIO_DEC_POOL_NUM=3" />
+					<Add option="-DAUDIO_LOCAL_DEC_USE_MALLOC" />
+					<Add option="-DCONFIG_TONE_LOCK_BY_BT_TIME" />
+					<Add option="-DCONFIG_LMP_CONN_SUSPEND_ENABLE" />
+					<Add option="-DCONFIG_BTCTRLER_TASK_DEL_ENABLE" />
+					<Add option="-DCONFIG_LINK_DISTURB_SCAN_ENABLE=0" />
+					<Add option="-DCONFIG_UPDATA_ENABLE" />
+					<Add option="-DCONFIG_OTA_UPDATA_ENABLE" />
+					<Add option="-DCONFIG_ITEM_FORMAT_VM" />
+					<Add option="-DCONFIG_MMU_ENABLE" />
+					<Add option="-DCONFIG_AEC_M=256" />
+					<Add option="-DCONFIG_AUDIO_ONCHIP" />
+					<Add option="-DCONFIG_MEDIA_DEVELOP_ENABLE" />
+					<Add option="-DCONFIG_MIXER_CYCLIC" />
+					<Add option="-D__GCC_PI32V2__" />
+					<Add option="-DCONFIG_NEW_ECC_ENABLE" />
+					<Add directory="include_lib" />
+					<Add directory="include_lib/driver" />
+					<Add directory="include_lib/driver/device" />
+					<Add directory="include_lib/driver/cpu" />
+					<Add directory="include_lib/system" />
+					<Add directory="include_lib/system/generic" />
+					<Add directory="include_lib/system/device" />
+					<Add directory="include_lib/system/fs" />
+					<Add directory="include_lib/system/ui" />
+					<Add directory="include_lib/btctrler" />
+					<Add directory="include_lib/btctrler/port" />
+					<Add directory="include_lib/update" />
+					<Add directory="include_lib/media/media_develop" />
+					<Add directory="include_lib/media/media_develop/media" />
+					<Add directory="include_lib/media/media_develop/media/cpu" />
+					<Add directory="include_lib/media/media_develop/media/cpu/asm" />
+					<Add directory="cpu/audio_mic" />
+					<Add directory="apps/soundbox/include" />
+					<Add directory="apps/soundbox/include/task_manager" />
+					<Add directory="apps/soundbox/include/task_manager/bt" />
+					<Add directory="apps/soundbox/include/user_api" />
+					<Add directory="apps/common" />
+					<Add directory="apps/common/device" />
+					<Add directory="apps/common/audio" />
+					<Add directory="apps/common/audio/stream" />
+					<Add directory="apps/common/power_manage" />
+					<Add directory="apps/common/dev_manager" />
+					<Add directory="apps/common/file_operate" />
+					<Add directory="apps/common/music" />
+					<Add directory="apps/common/include" />
+					<Add directory="apps/common/config/include" />
+					<Add directory="apps/soundbox/board" />
+					<Add directory="cpu" />
+					<Add directory="cpu/audio_common" />
+					<Add directory="cpu/audio_dec" />
+					<Add directory="cpu/audio_enc" />
+					<Add directory="cpu/audio_effect" />
+					<Add directory="cpu/localtws" />
+					<Add directory="include_lib/btstack" />
+					<Add directory="apps/common/usb" />
+					<Add directory="apps/common/usb/device" />
+					<Add directory="apps/common/usb/host" />
+					<Add directory="apps/bylesdk/ble_app" />
+					<Add directory="apps/bylesdk/ble_app/byle_protocol" />
+					<Add directory="apps/bylesdk/ble_app/multi_demo" />
+					<Add directory="apps/bylesdk/ble_app/le_client_demo" />
+					<Add directory="apps/bylesdk/ble_app/trans_data_demo" />
+					<Add directory="apps/bylesdk/ble_app/tuya_protocol" />
+					<Add directory="apps/bylesdk/ble_app/third_party_profile" />
+					<Add directory="apps/bylesdk/ble_app/btmate_protocol" />
+					<Add directory="apps/bylesdk/ble_app/btmate_protocol/include" />
+					<Add directory="apps/bylesdk/ble_app/btmate_protocol/adv_rcsp_protocol" />
+					<Add directory="apps/bylesdk/ble_app/btmate_protocol/adv_app_setting" />
+					<Add directory="apps/bylesdk/ble_app/btmate_protocol/online_db" />
+					<Add directory="apps/bylesdk/ble_app/btmate_protocol/rcsp_updata" />
+					<Add directory="apps/bylesdk/ble_app/ai_app_protocol" />
+					<Add directory="apps/bylesdk/ble_app/tuya_protocol/product_test" />
+					<Add directory="apps/bylesdk/ble_app/tuya_protocol/uart_common" />
+					<Add directory="apps/bylesdk/ble_app/tuya_protocol/extern_components/mbedtls" />
+					<Add directory="apps/bylesdk/ble_app/tuya_protocol/port" />
+					<Add directory="apps/bylesdk/ble_app/tuya_protocol/sdk/include" />
+					<Add directory="apps/bylesdk/ble_app/tuya_protocol/sdk/lib" />
+					<Add directory="apps/bylesdk" />
+					<Add directory="apps/bylesdk/byle_kws_app" />
+					<Add directory="apps/bylesdk/music_led_app" />
+					<Add directory="apps/bylesdk/pwm_app" />
+					<Add directory="apps/bylesdk/spiled_app" />
+					<Add directory="apps/bylesdk/fan_motor_app" />
+					<Add directory="apps/bylesdk/byle_cmd_lib" />
+					<Add directory="apps/bylesdk/soundbox_app" />
+					<Add directory="apps/bylesdk/byle_kws_app/kwsA_source" />
+					<Add directory="apps/bylesdk/uart_app" />
+					<Add directory="apps/bylesdk/user_app" />
+					<Add directory="apps/bylesdk/audio_app" />
+					<Add directory="apps/bylesdk/swrtc_app" />
+					<Add directory="apps/bylesdk/tts_app" />
+					<Add directory="apps/bylesdk/mic_app" />
+					<Add directory="apps/bylesdk/byle_Interface_app" />
+					<Add directory="apps/bylesdk/ir_emitter" />
+					<Add directory="apps/bylesdk/audio_pa_app" />
+					<Add directory="src" />
+					<Add directory="apps/bylesdk/lyrics_app" />
+					<Add directory="apps/soundbox/ui/led_lyric" />
+					<Add directory="apps/common/ui/lcd" />
+					<Add directory="apps/soundbox/ui/lcd" />
+					<Add directory="apps/bylesdk/yk_app" />
+				</Compiler>
+				<Linker>
+					<Add option="-flto" />
+					<Add option="--plugin-opt=-pi32v2-always-use-itblock=false" />
+					<Add option="--plugin-opt=-enable-ipra=true" />
+					<Add option="--plugin-opt=-pi32v2-merge-max-offset=4096" />
+					<Add option="--plugin-opt=-pi32v2-enable-simd=true" />
+					<Add option="--plugin-opt=mcpu=r3" />
+					<Add option="--plugin-opt=-enable-movable-region=true" />
+					<Add option="--plugin-opt=-movable-region-section-prefix=movable.slot." />
+					<Add option="--plugin-opt=-global-merge-on-const" />
+					<Add option="--plugin-opt=-inline-threshold=10" />
+					<Add option="--plugin-opt=-inline-normal-into-special-section=true" />
+					<Add option="--plugin-opt=-dont-used-symbol-list=malloc,free,sprintf,printf,puts,putchar" />
+					<Add option="--plugin-opt=save-temps" />
+					<Add option="--plugin-opt=-pi32v2-enable-rep-memop" />
+					<Add option="--sort-common" />
+					<Add option="--dont-complain-call-overflow" />
+					<Add option="--plugin-opt=-used-symbol-file=cpu/sdk_used_list.used" />
+					<Add option="--gc-sections" />
+					<Add option="--start-group" />
+					<Add option="include_lib/liba/system.a" />
+					<Add option="include_lib/liba/cpu.a" />
+					<Add option="include_lib/liba/ui.a" />
+					<Add option="include_lib/liba/math.a" />
+					<Add option="include_lib/liba/media_lib.a" />
+					<Add option="include_lib/liba/media.a" />
+					<Add option="include_lib/liba/ai_app.a" />
+					<Add option="include_lib/liba/auido_enc.a" />
+					<Add option="include_lib/liba/auido_dec.a" />
+					<Add option="include_lib/liba/bt.a" />
+					<Add option="include_lib/liba/auidoeffect.a" />
+					<Add option="include_lib/liba/mic_effect.a" />
+					<Add option="apps/bylesdk/ble_app/tuya_protocol/sdk/lib/libtuya_lib.a" />
+					<Add option="apps/bylesdk/byle_kws_app/lib_kwsA.a" />
+					<Add option="apps/bylesdk/byle_kws_app/lib_kwsB.a" />
+					<Add option="apps/bylesdk/byle_kws_app/lib_byle_aec.a" />
+					<Add option="apps/bylesdk/byle_kws_app/byle_kws_api.a" />
+					<Add option="apps/bylesdk/lyrics_app/lib_quanmin.a" />
+					<Add option="apps/bylesdk/lyrics_app/byle_uidot_lib.a" />
+					<Add option="apps/bylesdk/byle_kws_app/lib_ansA.a" />
+					<Add option="apps/bylesdk/byle_kws_app/lib_ansC.a" />
+					<Add option="apps/bylesdk/ir_emitter/byle_ir_lib.a" />
+					<Add option="apps/bylesdk/ir_emitter/lib_irB.a" />
+					<Add option="apps/bylesdk/ir_emitter/lib_irA.a" />
+					<Add option="apps/bylesdk/audio_app/bylecodeclib.a" />
+					<Add option="apps/bylesdk/tts_app/bylettsapi.a" />
+					<Add option="apps/bylesdk/tts_app/lib_tts.a" />
+					<Add option="--end-group" />
+					<Add option="-Tcpu/sdk.ld" />
+					<Add option="-M=cpu/sdk.map" />
+					<Add library="include_lib/liba/libm.a" />
+				</Linker>
+				<ExtraCommands>
+					<Add before="apps\bylesdk\byle_kws_app\Byle_build_pre.bat" />
+					<Add before="$compiler $options $includes -D__LD__ -E -P cpu\sdk_used_list.c -o cpu\sdk_used_list.used" />
+					<Add before="$compiler $options $includes -D__LD__ -E -P cpu\sdk_ld.c -o cpu\sdk.ld" />
+					<Add before="$compiler $options $includes -E -P cpu\flash_config.c -o byletools\isd_config.ini" />
+					<Add before="$compiler $options $includes -D__LD__ -E -P cpu\download_byle.c -o byletools\download_byle.bat" />
+					<Add before="byletools\compiler_tools\fixbat.exe byletools\download_byle.bat" />
+					<Add after="byletools\download_byle.bat out.bin" />
+					<Mode after="always" />
+				</ExtraCommands>
+			</Target>
+		</Build>
+		<Unit filename="apps/bylesdk/audio_app/byle_audio_dec.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/audio_pa_app/byle_audio_pa.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/ai_app_protocol/3th_profile_api.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/ai_app_protocol/3th_profile_api.h" />
+		<Unit filename="apps/bylesdk/ble_app/ai_app_protocol/app_protocol_api.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/ai_app_protocol/app_protocol_api.h" />
+		<Unit filename="apps/bylesdk/ble_app/ai_app_protocol/app_protocol_common.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/ai_app_protocol/app_protocol_common.h" />
+		<Unit filename="apps/bylesdk/ble_app/ai_app_protocol/app_protocol_deal.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/ai_app_protocol/app_protocol_dma.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/ai_app_protocol/app_protocol_gma.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/ai_app_protocol/app_protocol_mma.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/ai_app_protocol/app_protocol_ota.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/ai_app_protocol/app_protocol_ota.h" />
+		<Unit filename="apps/bylesdk/ble_app/ai_app_protocol/app_protocol_tme.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/ai_app_protocol/custom_cfg.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/ai_app_protocol/custom_cfg.h" />
+		<Unit filename="apps/bylesdk/ble_app/ai_app_protocol/mic_rec.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/byle_protocol/ble_app.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/byle_protocol/ble_app.h" />
+		<Unit filename="apps/bylesdk/ble_app/byle_protocol/ble_key.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/byle_protocol/ble_key.h" />
+		<Unit filename="apps/bylesdk/ble_app/byle_protocol/le_byle_data.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/byle_protocol/le_byle_data.h" />
+		<Unit filename="apps/bylesdk/ble_app/byle_protocol/le_client_adv_key.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/byle_protocol/le_client_adv_key.h" />
+		<Unit filename="apps/bylesdk/ble_app/le_client_demo/le_client_demo.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/le_client_demo/le_client_demo.h" />
+		<Unit filename="apps/bylesdk/ble_app/multi_demo/le_multi_client.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/multi_demo/le_multi_common.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/multi_demo/le_multi_common.h" />
+		<Unit filename="apps/bylesdk/ble_app/multi_demo/le_multi_trans.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/multi_demo/le_multi_trans.h" />
+		<Unit filename="apps/bylesdk/ble_app/trans_data_demo/le_trans_data.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/trans_data_demo/le_trans_data.h" />
+		<Unit filename="apps/bylesdk/ble_app/trans_data_demo/spp_trans_data.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/trans_data_demo/spp_trans_data.h" />
+		<Unit filename="apps/bylesdk/ble_app/trans_data_demo/trans_data_demo.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/extern_components/mbedtls/aes.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/extern_components/mbedtls/aes.h" />
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/extern_components/mbedtls/ccm.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/extern_components/mbedtls/ccm.h" />
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/extern_components/mbedtls/hmac.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/extern_components/mbedtls/hmac.h" />
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/extern_components/mbedtls/md5.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/extern_components/mbedtls/md5.h" />
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/extern_components/mbedtls/sha1.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/extern_components/mbedtls/sha1.h" />
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/extern_components/mbedtls/sha256.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/extern_components/mbedtls/sha256.h" />
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/port/tuya_ble_port.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/port/tuya_ble_port.h" />
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/port/tuya_ble_port_AD697x.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/port/tuya_ble_port_peripheral.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/port/tuya_ble_port_peripheral.h" />
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/port/tuya_ble_stdlib.h" />
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/product_test/tuya_ble_app_production_test.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/product_test/tuya_ble_app_production_test.h" />
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/sdk/src/tuya_ble_api.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/sdk/src/tuya_ble_bulk_data.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/sdk/src/tuya_ble_data_handler.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/sdk/src/tuya_ble_event.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/sdk/src/tuya_ble_event_handler.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/sdk/src/tuya_ble_event_handler_weak.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/sdk/src/tuya_ble_feature_weather.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/sdk/src/tuya_ble_gatt_send_queue.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/sdk/src/tuya_ble_heap.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/sdk/src/tuya_ble_main.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/sdk/src/tuya_ble_mem.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/sdk/src/tuya_ble_mutli_tsf_protocol.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/sdk/src/tuya_ble_queue.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/sdk/src/tuya_ble_storage.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/sdk/src/tuya_ble_unix_time.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/sdk/src/tuya_ble_utils.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/tuya_ble_app_demo.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/tuya_ble_app_demo.h" />
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/tuya_ble_config.h" />
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/tuya_ble_sdk_version.h" />
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/tuya_demo.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/tuya_demo.h" />
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/tuya_ota.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/tuya_ota.h" />
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/tuya_usertask.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/uart_common/tuya_ble_app_uart_common_handler.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ble_app/tuya_protocol/uart_common/tuya_ble_app_uart_common_handler.h" />
+		<Unit filename="apps/bylesdk/byle_Interface_app/byle_Interface.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/byle_cmd_lib/byle_cmd_lib.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/byle_kws_app/byle_AEC.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/byle_kws_app/byle_cmd_kws.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/byle_kws_app/byle_kws_app.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/byle_kws_app/byle_kws_switch_io.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/byle_kws_app/byle_kws_tone_player.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/fan_motor_app/ACM6753.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/fan_motor_app/fan_motor.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/ir_emitter/ir_emitter.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/lyrics_app/le_quanmin_data.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/lyrics_app/led_p08.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/lyrics_app/lyric_quanmin.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/lyrics_app/lyrics_app.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/lyrics_app/lyrics_uart_dev.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/masser_hot_app/masser_hot.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/music_led_app/Music_led.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/music_led_app/wy_led.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/pwm_app/user_pwm.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/soundbox_app/browser.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/soundbox_app/soundbox_app.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/spiled_app/spi_rgbled.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/swrtc_app/sw_rtc.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/tts_app/byle_tts.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/uart_app/byle_uart_api.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/uart_app/uart_app.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/user_app/beep.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/user_app/byle_user_gpio.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/user_app/user_app.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/yk_app/yk_main.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/bylesdk/yk_app/yk_uart.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/audio/audio_digital_vol.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/audio/audio_digital_vol.h" />
+		<Unit filename="apps/common/audio/audio_utils.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/audio/audio_utils.h" />
+		<Unit filename="apps/common/audio/decode/audio_key_tone.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/audio/decode/decode.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/audio/encode/encode_write.h" />
+		<Unit filename="apps/common/audio/encode/encode_write_file.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/audio/sine_make.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/audio/sine_make.h" />
+		<Unit filename="apps/common/audio/stream/stream_entry.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/audio/stream/stream_entry.h" />
+		<Unit filename="apps/common/audio/stream/stream_src.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/audio/stream/stream_src.h" />
+		<Unit filename="apps/common/audio/stream/stream_sync.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/audio/stream/stream_sync.h" />
+		<Unit filename="apps/common/audio/uartPcmSender.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/bt_common/bt_test_api.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/config/app_config.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/config/bt_profile_config.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/config/ci_transport_uart.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/config/include/bt_profile_cfg.h" />
+		<Unit filename="apps/common/debug/debug.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/debug/debug_lite.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/dev_manager/dev_manager.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/dev_manager/dev_manager.h" />
+		<Unit filename="apps/common/dev_manager/dev_reg.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/dev_manager/dev_reg.h" />
+		<Unit filename="apps/common/dev_manager/dev_update.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/dev_manager/dev_update.h" />
+		<Unit filename="apps/common/device/bmp280/bmp280.h" />
+		<Unit filename="apps/common/device/detection.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/device/fm/bk1080/BK1080.h" />
+		<Unit filename="apps/common/device/fm/bk1080/Bk1080.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/device/fm/fm_inside/fm_inside.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/device/fm/fm_inside/fm_inside.h" />
+		<Unit filename="apps/common/device/fm/fm_manage.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/device/fm/qn8035/QN8035.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/device/fm/qn8035/QN8035.h" />
+		<Unit filename="apps/common/device/fm/rda5807/RDA5807.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/device/fm/rda5807/RDA5807.h" />
+		<Unit filename="apps/common/device/fm_emitter/ac3433/ac3433.h" />
+		<Unit filename="apps/common/device/fm_emitter/fm_emitter_manage.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/device/fm_emitter/fm_inside/fm_emitter_inside.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/device/fm_emitter/fm_inside/fm_emitter_inside.h" />
+		<Unit filename="apps/common/device/fm_emitter/qn8007/qn8007.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/device/fm_emitter/qn8007/qn8007.h" />
+		<Unit filename="apps/common/device/fm_emitter/qn8027/qn8027.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/device/fm_emitter/qn8027/qn8027.h" />
+		<Unit filename="apps/common/device/gSensor/EPMotion.h" />
+		<Unit filename="apps/common/device/gSensor/SC7A20.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/device/gSensor/SC7A20.h" />
+		<Unit filename="apps/common/device/gSensor/da230.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/device/gSensor/da230.h" />
+		<Unit filename="apps/common/device/gSensor/gSensor_manage.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/device/gSensor/gSensor_manage.h" />
+		<Unit filename="apps/common/device/gSensor/mira_std.h" />
+		<Unit filename="apps/common/device/gps/atk1218_bd.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/device/gps/atk1218_bd.h" />
+		<Unit filename="apps/common/device/max30102/algorithm.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/device/max30102/algorithm.h" />
+		<Unit filename="apps/common/device/max30102/max30102.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/device/max30102/max30102.h" />
+		<Unit filename="apps/common/device/nandflash/nandflash.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/device/norflash/norflash.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/fat_nor/cfg_private.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/fat_nor/nor_fs.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/fat_nor/phone_rec_fs.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/fat_nor/virfat_flash.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/file_operate/file_api.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/file_operate/file_bs_deal.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/file_operate/file_bs_deal.h" />
+		<Unit filename="apps/common/file_operate/file_manager.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/file_operate/file_manager.h" />
+		<Unit filename="apps/common/hid/hid_user.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/iap/iAP_des.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/iap/iAP_device.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/iap/iAP_iic.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/include/bt_common.h" />
+		<Unit filename="apps/common/include/cfg_private.h" />
+		<Unit filename="apps/common/include/nandflash.h" />
+		<Unit filename="apps/common/include/norflash.h" />
+		<Unit filename="apps/common/include/standard_hid.h" />
+		<Unit filename="apps/common/include/update_tws.h" />
+		<Unit filename="apps/common/include/update_tws_new.h" />
+		<Unit filename="apps/common/key/adkey.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/key/adkey_rtcvdd.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/key/iokey.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/key/irkey.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/key/key_driver.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/key/key_table/adkey_table.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/key/key_table/iokey_table.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/key/key_table/irkey_table.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/key/rdec_key.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/key/slidekey.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/music/breakpoint.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/music/breakpoint.h" />
+		<Unit filename="apps/common/music/general_player.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/music/general_player.h" />
+		<Unit filename="apps/common/music/music_decrypt.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/music/music_decrypt.h" />
+		<Unit filename="apps/common/music/music_id3.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/music/music_id3.h" />
+		<Unit filename="apps/common/music/music_player.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/music/music_player.h" />
+		<Unit filename="apps/common/rec_nor/nor_interface.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/rec_nor/nor_interface.h" />
+		<Unit filename="apps/common/rec_nor/nor_rec_fs.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/rec_nor/nor_rec_fs.h" />
+		<Unit filename="apps/common/storage_dev/storage_dev.h" />
+		<Unit filename="apps/common/ui/lcd/lcd_ui_api.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/ui/lcd_simple/lcd_simple_api.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/ui/lcd_simple/ui.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/ui/lcd_simple/ui_mainmenu.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/ui/led7/led7_ui_api.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/ui/led_lyric/lyric_ui_api.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/update/norflash_ufw_update.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/update/norflash_update.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/update/testbox_update.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/update/uart_update.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/update/uart_update_master.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/update/update.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/update/update_tws_new.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/usb/device/cdc.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/usb/device/cdc.h" />
+		<Unit filename="apps/common/usb/device/cdc_defs.h" />
+		<Unit filename="apps/common/usb/device/descriptor.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/usb/device/hid.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/usb/device/msd.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/usb/device/msd_upgrade.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/usb/device/task_pc.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/usb/device/uac1.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/usb/device/uac_stream.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/usb/device/uac_stream.h" />
+		<Unit filename="apps/common/usb/device/usb_device.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/usb/device/user_setup.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/usb/host/adb.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/usb/host/adb.h" />
+		<Unit filename="apps/common/usb/host/aoa.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/usb/host/aoa.h" />
+		<Unit filename="apps/common/usb/host/apple_mfi.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/usb/host/audio.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/usb/host/audio.h" />
+		<Unit filename="apps/common/usb/host/audio_demo.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/usb/host/hid.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/usb/host/hid.h" />
+		<Unit filename="apps/common/usb/host/usb_bulk_transfer.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/usb/host/usb_bulk_transfer.h" />
+		<Unit filename="apps/common/usb/host/usb_ctrl_transfer.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/usb/host/usb_ctrl_transfer.h" />
+		<Unit filename="apps/common/usb/host/usb_hid_keys.h" />
+		<Unit filename="apps/common/usb/host/usb_host.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/usb/host/usb_storage.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/usb/host/usb_storage.h" />
+		<Unit filename="apps/common/usb/usb_common_def.h" />
+		<Unit filename="apps/common/usb/usb_config.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/usb/usb_config.h" />
+		<Unit filename="apps/common/usb/usb_host_config.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/common/usb/usb_std_class_def.h" />
+		<Unit filename="apps/soundbox/aec/audio_aec.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/app_main.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/board/board_config.h" />
+		<Unit filename="apps/soundbox/board/board_demo.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/board/board_demo_cfg.h" />
+		<Unit filename="apps/soundbox/common/dev_status.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/common/init.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/common/task_table.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/common/tone_table.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/common/user_cfg.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/font/fontinit.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/include/aec_user.h" />
+		<Unit filename="apps/soundbox/include/app_action.h" />
+		<Unit filename="apps/soundbox/include/app_charge.h" />
+		<Unit filename="apps/soundbox/include/app_chargestore.h" />
+		<Unit filename="apps/soundbox/include/app_config.h" />
+		<Unit filename="apps/soundbox/include/app_main.h" />
+		<Unit filename="apps/soundbox/include/app_online_cfg.h" />
+		<Unit filename="apps/soundbox/include/app_power_manage.h" />
+		<Unit filename="apps/soundbox/include/app_task.h" />
+		<Unit filename="apps/soundbox/include/common/Resample_api.h" />
+		<Unit filename="apps/soundbox/include/common/app_common.h" />
+		<Unit filename="apps/soundbox/include/common/dev_status.h" />
+		<Unit filename="apps/soundbox/include/common/fm_emitter_led7_ui.h" />
+		<Unit filename="apps/soundbox/include/common/power_off.h" />
+		<Unit filename="apps/soundbox/include/common/user_msg.h" />
+		<Unit filename="apps/soundbox/include/fm_emitter/fm_emitter_manage.h" />
+		<Unit filename="apps/soundbox/include/key_event_deal.h" />
+		<Unit filename="apps/soundbox/include/power_on.h" />
+		<Unit filename="apps/soundbox/include/soundbox.h" />
+		<Unit filename="apps/soundbox/include/task_manager/bt/bt.h" />
+		<Unit filename="apps/soundbox/include/task_manager/bt/bt_ble.h" />
+		<Unit filename="apps/soundbox/include/task_manager/bt/bt_emitter.h" />
+		<Unit filename="apps/soundbox/include/task_manager/bt/bt_tws.h" />
+		<Unit filename="apps/soundbox/include/task_manager/bt/bt_vartual_fast_connect.h" />
+		<Unit filename="apps/soundbox/include/task_manager/bt/vol_sync.h" />
+		<Unit filename="apps/soundbox/include/task_manager/fm/fm.h" />
+		<Unit filename="apps/soundbox/include/task_manager/fm/fm_api.h" />
+		<Unit filename="apps/soundbox/include/task_manager/fm/fm_manage.h" />
+		<Unit filename="apps/soundbox/include/task_manager/fm/fm_rw.h" />
+		<Unit filename="apps/soundbox/include/task_manager/linein/linein.h" />
+		<Unit filename="apps/soundbox/include/task_manager/linein/linein_dev.h" />
+		<Unit filename="apps/soundbox/include/task_manager/music/music.h" />
+		<Unit filename="apps/soundbox/include/task_manager/music/music_ui.h" />
+		<Unit filename="apps/soundbox/include/task_manager/pc/pc.h" />
+		<Unit filename="apps/soundbox/include/task_manager/pc/usb_msd.h" />
+		<Unit filename="apps/soundbox/include/task_manager/record/record.h" />
+		<Unit filename="apps/soundbox/include/task_manager/rtc/alarm.h" />
+		<Unit filename="apps/soundbox/include/task_manager/rtc/rtc_ui.h" />
+		<Unit filename="apps/soundbox/include/task_manager/sleep/sleep.h" />
+		<Unit filename="apps/soundbox/include/task_manager/spdif/hdmi_cec.h" />
+		<Unit filename="apps/soundbox/include/task_manager/spdif/hdmi_cec_api.h" />
+		<Unit filename="apps/soundbox/include/tone_player.h" />
+		<Unit filename="apps/soundbox/include/ui/lcd_seg/lcd_seg3x9_driver.h" />
+		<Unit filename="apps/soundbox/include/ui/lcd_simple/menu.h" />
+		<Unit filename="apps/soundbox/include/ui/lcd_simple/ui.h" />
+		<Unit filename="apps/soundbox/include/ui/lcd_simple/ui_mainmenu.h" />
+		<Unit filename="apps/soundbox/include/ui/lcd_spi/lcd_drive.h" />
+		<Unit filename="apps/soundbox/include/ui/led7/led7_driver.h" />
+		<Unit filename="apps/soundbox/include/ui/res_config.h" />
+		<Unit filename="apps/soundbox/include/ui/style_led7.h" />
+		<Unit filename="apps/soundbox/include/ui/ui_api.h" />
+		<Unit filename="apps/soundbox/include/ui/ui_common.h" />
+		<Unit filename="apps/soundbox/include/ui/ui_style.h" />
+		<Unit filename="apps/soundbox/include/ui_manage.h" />
+		<Unit filename="apps/soundbox/include/user_api/app_status_api.h" />
+		<Unit filename="apps/soundbox/include/user_api/dev_multiplex_api.h" />
+		<Unit filename="apps/soundbox/include/user_api/product_info_api.h" />
+		<Unit filename="apps/soundbox/include/user_cfg_id.h" />
+		<Unit filename="apps/soundbox/log_config/app_config.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/log_config/lib_btctrler_config.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/log_config/lib_btstack_config.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/log_config/lib_driver_config.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/log_config/lib_media_config.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/log_config/lib_system_config.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/log_config/lib_update_config.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/power_manage/app_charge.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/power_manage/app_chargestore.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/power_manage/app_power_manage.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/sdk_version.z.S" />
+		<Unit filename="apps/soundbox/task_manager/app_common.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/task_manager/app_task_switch.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/task_manager/bt/bt.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/task_manager/bt/bt_ble.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/task_manager/bt/bt_emitter.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/task_manager/bt/bt_event_fun.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/task_manager/bt/bt_key_fun.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/task_manager/bt/bt_product_test.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/task_manager/bt/bt_switch_fun.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/task_manager/bt/bt_tws.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/task_manager/bt/bt_vartual_fast_connect.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/task_manager/bt/vol_sync.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/task_manager/fm/fm.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/task_manager/fm/fm_api.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/task_manager/fm/fm_rw.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/task_manager/idle/idle.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/task_manager/linein/linein.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/task_manager/linein/linein_api.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/task_manager/linein/linein_dev.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/task_manager/music/music.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/task_manager/pc/pc.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/task_manager/power_off/power_off.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/task_manager/power_on/power_on.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/task_manager/record/record.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/task_manager/rtc/alarm_api.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/task_manager/rtc/alarm_user.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/task_manager/rtc/rtc.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/task_manager/rtc/virtual_rtc.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/task_manager/sleep/sleep.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/task_manager/spdif/hdmi_cec_drv.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/task_manager/spdif/spdif.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/task_manager/task_key.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/ui/lcd/STYLE_02/bt_action.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/ui/lcd/STYLE_02/clock_action.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/ui/lcd/STYLE_02/file_brower.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/ui/lcd/STYLE_02/fm_action.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/ui/lcd/STYLE_02/linein_action.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/ui/lcd/STYLE_02/music_action.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/ui/lcd/STYLE_02/record_action.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/ui/lcd/STYLE_02/system_action.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/ui/lcd/lyrics_api.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/ui/lcd/lyrics_api.h" />
+		<Unit filename="apps/soundbox/ui/lcd/ui_sys_param_api.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/ui/lcd/ui_sys_param_api.h" />
+		<Unit filename="apps/soundbox/ui/lcd_simple/my_demo.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/ui/led7/ui_bt.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/ui/led7/ui_common.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/ui/led7/ui_fm.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/ui/led7/ui_fm_emitter.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/ui/led7/ui_idle.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/ui/led7/ui_linein.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/ui/led7/ui_music.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/ui/led7/ui_pc.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/ui/led7/ui_record.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/ui/led7/ui_rtc.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/ui/led/pwm_led_api.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/ui/led/pwm_led_para_table.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/ui/led_lyric/led_lyric.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/ui/led_lyric/led_lyric.h" />
+		<Unit filename="apps/soundbox/ui/led_lyric/lyric_ui_bt.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/ui/led_lyric/lyric_ui_common.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/ui/led_lyric/lyric_ui_fm.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/ui/led_lyric/lyric_ui_idle.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/ui/led_lyric/lyric_ui_linein.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/ui/led_lyric/lyric_ui_music.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/ui/led_lyric/lyric_ui_pc.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/ui/led_lyric/lyric_ui_power_off.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/ui/led_lyric/lyric_ui_power_on.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/ui/led_lyric/lyric_ui_record.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/ui/led_lyric/lyric_ui_rtc.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/user_api/app_pwmled_api.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/user_api/app_record_api.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/user_api/app_special_play_api.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/user_api/app_status_api.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/user_api/dev_multiplex_api.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/user_api/product_info_api.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="apps/soundbox/version.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/adc_api.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_common/app_audio.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_common/audio_iis.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_common/audio_iis.h" />
+		<Unit filename="cpu/audio_common/audio_link.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_common/audio_link.h" />
+		<Unit filename="cpu/audio_config.h" />
+		<Unit filename="cpu/audio_dec/audio_dec.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_dec/audio_dec.h" />
+		<Unit filename="cpu/audio_dec/audio_dec_bt.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_dec/audio_dec_bt.h" />
+		<Unit filename="cpu/audio_dec/audio_dec_file.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_dec/audio_dec_file.h" />
+		<Unit filename="cpu/audio_dec/audio_dec_fm.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_dec/audio_dec_fm.h" />
+		<Unit filename="cpu/audio_dec/audio_dec_linein.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_dec/audio_dec_linein.h" />
+		<Unit filename="cpu/audio_dec/audio_dec_midi_ctrl.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_dec/audio_dec_midi_ctrl.h" />
+		<Unit filename="cpu/audio_dec/audio_dec_midi_file.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_dec/audio_dec_pc.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_dec/audio_dec_pc.h" />
+		<Unit filename="cpu/audio_dec/audio_dec_record.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_dec/audio_dec_record.h" />
+		<Unit filename="cpu/audio_dec/audio_dec_spdif.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_dec/audio_dec_spdif.h" />
+		<Unit filename="cpu/audio_dec/audio_dec_tone.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_dec/audio_dec_tone.h" />
+		<Unit filename="cpu/audio_dec/audio_spectrum.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_dec/audio_spectrum.h" />
+		<Unit filename="cpu/audio_dec/audio_sync.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_dec/audio_usb_mic.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_dec/tone_player.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_effect/eq_config.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_enc/audio_adc_demo.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_enc/audio_dongle_codec.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_enc/audio_dongle_codec.h" />
+		<Unit filename="cpu/audio_enc/audio_enc.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_enc/audio_enc.h" />
+		<Unit filename="cpu/audio_enc/audio_enc_file.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_enc/audio_enc_file.h" />
+		<Unit filename="cpu/audio_enc/audio_enc_recoder.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_enc/audio_enc_recoder.h" />
+		<Unit filename="cpu/audio_enc/audio_mic_codec.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_enc/audio_recorder_mix.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_enc/audio_recorder_mix.h" />
+		<Unit filename="cpu/audio_enc/audio_sbc_codec.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_enc/audio_sbc_codec.h" />
+		<Unit filename="cpu/audio_mic/effect_cfg.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_mic/effect_cfg.h" />
+		<Unit filename="cpu/audio_mic/effect_debug.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_mic/effect_debug.h" />
+		<Unit filename="cpu/audio_mic/effect_reg.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_mic/effect_reg.h" />
+		<Unit filename="cpu/audio_mic/effect_reg_echo.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_mic/effect_reg_echo.h" />
+		<Unit filename="cpu/audio_mic/effect_reg_reverb.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_mic/effect_reg_reverb.h" />
+		<Unit filename="cpu/audio_mic/effect_tool.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_mic/effect_tool.h" />
+		<Unit filename="cpu/audio_mic/loud_speaker.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_mic/loud_speaker.h" />
+		<Unit filename="cpu/audio_mic/mic_effect.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_mic/mic_effect.h" />
+		<Unit filename="cpu/audio_mic/mic_stream.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/audio_mic/mic_stream.h" />
+		<Unit filename="cpu/charge.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/chargebox_hw.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/chargestore.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/clock_cfg.h" />
+		<Unit filename="cpu/clock_manager.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/iic_eeprom_test.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/iic_hw.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/iic_slave_test.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/iic_soft.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/irflt.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/led_spi.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/ledc_test.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/localtws/localtws.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/localtws/localtws.h" />
+		<Unit filename="cpu/localtws/localtws_dec.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/mcpwm.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/overlay_code.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/overlay_code.h" />
+		<Unit filename="cpu/plcnt.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/port_wkup.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/pwm_led.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/setup.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/spi.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/spi_test.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/uart_bt_product.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/uart_dev.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/uart_test.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/ui_driver/LED_1888/LED1888.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/ui_driver/interface/ui_platform.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/ui_driver/lcd_seg/lcd_seg3x9_driver.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/ui_driver/lcd_spi/lcd_drive.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/ui_driver/lcd_spi/spi_oled.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/ui_driver/led7/led7_driver.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/ui_driver/led7/led7_driver_cfg.h" />
+		<Unit filename="cpu/ui_driver/led7_timer.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="cpu/ui_driver/ui_common.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="include_lib/btctrler/ble/hci_ll.h" />
+		<Unit filename="include_lib/btctrler/ble/ll_config.h" />
+		<Unit filename="include_lib/btctrler/btcontroller_mode.h" />
+		<Unit filename="include_lib/btctrler/btcontroller_modules.h" />
+		<Unit filename="include_lib/btctrler/btctrler_task.h" />
+		<Unit filename="include_lib/btctrler/classic/hci_lmp.h" />
+		<Unit filename="include_lib/btctrler/classic/lmp_config.h" />
+		<Unit filename="include_lib/btctrler/classic/tws_api.h" />
+		<Unit filename="include_lib/btctrler/classic/tws_data_trans.h" />
+		<Unit filename="include_lib/btctrler/classic/tws_event.h" />
+		<Unit filename="include_lib/btctrler/classic/tws_local_media_sync.h" />
+		<Unit filename="include_lib/btctrler/classic/tws_pair.h" />
+		<Unit filename="include_lib/btctrler/hci_transport.h" />
+		<Unit filename="include_lib/btctrler/port/btcontroller_config.h" />
+		<Unit filename="include_lib/btstack/a2dp_media_codec.h" />
+		<Unit filename="include_lib/btstack/avctp_user.h" />
+		<Unit filename="include_lib/btstack/ble_user.h" />
+		<Unit filename="include_lib/btstack/bluetooth.h" />
+		<Unit filename="include_lib/btstack/bt_profile_config.h" />
+		<Unit filename="include_lib/btstack/btstack_error.h" />
+		<Unit filename="include_lib/btstack/btstack_event.h" />
+		<Unit filename="include_lib/btstack/btstack_task.h" />
+		<Unit filename="include_lib/btstack/btstack_typedef.h" />
+		<Unit filename="include_lib/btstack/le/att.h" />
+		<Unit filename="include_lib/btstack/le/ble_api.h" />
+		<Unit filename="include_lib/btstack/le/ble_data_types.h" />
+		<Unit filename="include_lib/btstack/le/gatt.h" />
+		<Unit filename="include_lib/btstack/le/le_user.h" />
+		<Unit filename="include_lib/btstack/le/sm.h" />
+		<Unit filename="include_lib/btstack/spp_user.h" />
+		<Unit filename="include_lib/driver/cpu/asm/adc_api.h" />
+		<Unit filename="include_lib/driver/cpu/asm/charge.h" />
+		<Unit filename="include_lib/driver/cpu/asm/chargestore.h" />
+		<Unit filename="include_lib/driver/cpu/asm/clock.h" />
+		<Unit filename="include_lib/driver/cpu/asm/clock_define.h" />
+		<Unit filename="include_lib/driver/cpu/asm/clock_hw.h" />
+		<Unit filename="include_lib/driver/cpu/asm/cpu.h" />
+		<Unit filename="include_lib/driver/cpu/asm/crc16.h" />
+		<Unit filename="include_lib/driver/cpu/asm/csfr.h" />
+		<Unit filename="include_lib/driver/cpu/asm/debug.h" />
+		<Unit filename="include_lib/driver/cpu/asm/efuse.h" />
+		<Unit filename="include_lib/driver/cpu/asm/fm_inside_api.h" />
+		<Unit filename="include_lib/driver/cpu/asm/gpio.h" />
+		<Unit filename="include_lib/driver/cpu/asm/hwi.h" />
+		<Unit filename="include_lib/driver/cpu/asm/iic_hw.h" />
+		<Unit filename="include_lib/driver/cpu/asm/iic_soft.h" />
+		<Unit filename="include_lib/driver/cpu/asm/iis.h" />
+		<Unit filename="include_lib/driver/cpu/asm/includes.h" />
+		<Unit filename="include_lib/driver/cpu/asm/irflt.h" />
+		<Unit filename="include_lib/driver/cpu/asm/irq.h" />
+		<Unit filename="include_lib/driver/cpu/asm/mcpwm.h" />
+		<Unit filename="include_lib/driver/cpu/asm/plcnt.h" />
+		<Unit filename="include_lib/driver/cpu/asm/power/p33.h" />
+		<Unit filename="include_lib/driver/cpu/asm/power_interface.h" />
+		<Unit filename="include_lib/driver/cpu/asm/pwm_led.h" />
+		<Unit filename="include_lib/driver/cpu/asm/rdec.h" />
+		<Unit filename="include_lib/driver/cpu/asm/rtc.h" />
+		<Unit filename="include_lib/driver/cpu/asm/sdmmc.h" />
+		<Unit filename="include_lib/driver/cpu/asm/sfc_norflash_api.h" />
+		<Unit filename="include_lib/driver/cpu/asm/sh50_isp.h" />
+		<Unit filename="include_lib/driver/cpu/asm/spi.h" />
+		<Unit filename="include_lib/driver/cpu/asm/spiflash.h" />
+		<Unit filename="include_lib/driver/cpu/asm/timer.h" />
+		<Unit filename="include_lib/driver/cpu/asm/uart.h" />
+		<Unit filename="include_lib/driver/cpu/asm/uart_dev.h" />
+		<Unit filename="include_lib/driver/cpu/asm/usb.h" />
+		<Unit filename="include_lib/driver/cpu/asm/wdt.h" />
+		<Unit filename="include_lib/driver/device/chargebox.h" />
+		<Unit filename="include_lib/driver/device/sdio_host_init.h" />
+		<Unit filename="include_lib/driver/device/sdmmc.h" />
+		<Unit filename="include_lib/driver/device/spiflash.h" />
+		<Unit filename="include_lib/driver/device/uart.h" />
+		<Unit filename="include_lib/driver/device/usb/ch9.h" />
+		<Unit filename="include_lib/driver/device/usb/device/descriptor.h" />
+		<Unit filename="include_lib/driver/device/usb/device/hid.h" />
+		<Unit filename="include_lib/driver/device/usb/device/msd.h" />
+		<Unit filename="include_lib/driver/device/usb/device/uac_audio.h" />
+		<Unit filename="include_lib/driver/device/usb/device/usb_stack.h" />
+		<Unit filename="include_lib/driver/device/usb/host/usb_host.h" />
+		<Unit filename="include_lib/driver/device/usb/otg.h" />
+		<Unit filename="include_lib/driver/device/usb/scsi.h" />
+		<Unit filename="include_lib/driver/device/usb/usb_phy.h" />
+		<Unit filename="include_lib/driver/device/wireless_charge.h" />
+		<Unit filename="include_lib/media/audio_stream.h" />
+		<Unit filename="include_lib/media/localtws_decoder.h" />
+		<Unit filename="include_lib/media/media_develop/media/MIDI_CTRL_API.h" />
+		<Unit filename="include_lib/media/media_develop/media/MIDI_DEC_API.h" />
+		<Unit filename="include_lib/media/media_develop/media/PLC.h" />
+		<Unit filename="include_lib/media/media_develop/media/a2dp_decoder.h" />
+		<Unit filename="include_lib/media/media_develop/media/application/audio_bfilt.h" />
+		<Unit filename="include_lib/media/media_develop/media/application/audio_buf_sync.h" />
+		<Unit filename="include_lib/media/media_develop/media/application/audio_dec_app.h" />
+		<Unit filename="include_lib/media/media_develop/media/application/audio_dig_vol.h" />
+		<Unit filename="include_lib/media/media_develop/media/application/audio_drc.h" />
+		<Unit filename="include_lib/media/media_develop/media/application/audio_echo_reverb.h" />
+		<Unit filename="include_lib/media/media_develop/media/application/audio_echo_src.h" />
+		<Unit filename="include_lib/media/media_develop/media/application/audio_energy_detect.h" />
+		<Unit filename="include_lib/media/media_develop/media/application/audio_eq.h" />
+		<Unit filename="include_lib/media/media_develop/media/application/audio_eq_drc_apply.h" />
+		<Unit filename="include_lib/media/media_develop/media/application/audio_equalloudness.h" />
+		<Unit filename="include_lib/media/media_develop/media/application/audio_howling.h" />
+		<Unit filename="include_lib/media/media_develop/media/application/audio_localtws.h" />
+		<Unit filename="include_lib/media/media_develop/media/application/audio_noisegate.h" />
+		<Unit filename="include_lib/media/media_develop/media/application/audio_output_dac.h" />
+		<Unit filename="include_lib/media/media_develop/media/application/audio_pemafrow.h" />
+		<Unit filename="include_lib/media/media_develop/media/application/audio_pitch.h" />
+		<Unit filename="include_lib/media/media_develop/media/application/audio_pitchspeed.h" />
+		<Unit filename="include_lib/media/media_develop/media/application/audio_surround.h" />
+		<Unit filename="include_lib/media/media_develop/media/application/audio_vbass.h" />
+		<Unit filename="include_lib/media/media_develop/media/application/audio_vocal_remove.h" />
+		<Unit filename="include_lib/media/media_develop/media/application/eq_config.h" />
+		<Unit filename="include_lib/media/media_develop/media/application/filtparm_api.h" />
+		<Unit filename="include_lib/media/media_develop/media/application/reverb_api.h" />
+		<Unit filename="include_lib/media/media_develop/media/audio_base.h" />
+		<Unit filename="include_lib/media/media_develop/media/audio_cfifo.h" />
+		<Unit filename="include_lib/media/media_develop/media/audio_decoder.h" />
+		<Unit filename="include_lib/media/media_develop/media/audio_encoder.h" />
+		<Unit filename="include_lib/media/media_develop/media/audio_resample.h" />
+		<Unit filename="include_lib/media/media_develop/media/audio_splicing.h" />
+		<Unit filename="include_lib/media/media_develop/media/audio_track.h" />
+		<Unit filename="include_lib/media/media_develop/media/automute.h" />
+		<Unit filename="include_lib/media/media_develop/media/channel_switch.h" />
+		<Unit filename="include_lib/media/media_develop/media/cpu/asm/Resample_api.h" />
+		<Unit filename="include_lib/media/media_develop/media/cpu/asm/audio_adc.h" />
+		<Unit filename="include_lib/media/media_develop/media/cpu/asm/audio_linein.h" />
+		<Unit filename="include_lib/media/media_develop/media/cpu/asm/audio_spdif.h" />
+		<Unit filename="include_lib/media/media_develop/media/cpu/asm/audio_src.h" />
+		<Unit filename="include_lib/media/media_develop/media/cpu/asm/audio_sync.h" />
+		<Unit filename="include_lib/media/media_develop/media/cpu/asm/cpu_includes.h" />
+		<Unit filename="include_lib/media/media_develop/media/cpu/asm/dac.h" />
+		<Unit filename="include_lib/media/media_develop/media/cpu/asm/howling_api.h" />
+		<Unit filename="include_lib/media/media_develop/media/cpu/asm/howling_pitchshifter_api.h" />
+		<Unit filename="include_lib/media/media_develop/media/cpu/asm/hw_eq.h" />
+		<Unit filename="include_lib/media/media_develop/media/cpu/asm/noisegate_api.h" />
+		<Unit filename="include_lib/media/media_develop/media/cpu/asm/pemafrow_api.h" />
+		<Unit filename="include_lib/media/media_develop/media/cpu/asm/ps_cal_api.h" />
+		<Unit filename="include_lib/media/media_develop/media/cpu/commproc.h" />
+		<Unit filename="include_lib/media/media_develop/media/effectrs_sync.h" />
+		<Unit filename="include_lib/media/media_develop/media/equalloudness/loudness_api.h" />
+		<Unit filename="include_lib/media/media_develop/media/esco_decoder.h" />
+		<Unit filename="include_lib/media/media_develop/media/file_decoder.h" />
+		<Unit filename="include_lib/media/media_develop/media/hw_fft.h" />
+		<Unit filename="include_lib/media/media_develop/media/includes.h" />
+		<Unit filename="include_lib/media/media_develop/media/midi_ctrl_decoder.h" />
+		<Unit filename="include_lib/media/media_develop/media/mixer.h" />
+		<Unit filename="include_lib/media/media_develop/media/mixer_cyclic.h" />
+		<Unit filename="include_lib/media/media_develop/media/mono2stereo/reverb_mono2stero_api.h" />
+		<Unit filename="include_lib/media/media_develop/media/pcm_decoder.h" />
+		<Unit filename="include_lib/media/media_develop/media/pitchshifter/pitchshifter_api.h" />
+		<Unit filename="include_lib/media/media_develop/media/sbc_enc.h" />
+		<Unit filename="include_lib/media/media_develop/media/spectrum/SpectrumShow_api.h" />
+		<Unit filename="include_lib/media/media_develop/media/spectrum/coeff_calculate_api.h" />
+		<Unit filename="include_lib/media/media_develop/media/spectrum/rms_api.h" />
+		<Unit filename="include_lib/media/media_develop/media/spectrum/spectrum_eq.h" />
+		<Unit filename="include_lib/media/media_develop/media/spectrum/spectrum_fft.h" />
+		<Unit filename="include_lib/media/media_develop/media/surround/effect_sur_api.h" />
+		<Unit filename="include_lib/media/media_develop/media/sw_drc.h" />
+		<Unit filename="include_lib/media/media_develop/media/vbass/vbass_api.h" />
+		<Unit filename="include_lib/system/app_core.h" />
+		<Unit filename="include_lib/system/app_msg.h" />
+		<Unit filename="include_lib/system/apple_dock/iAP.h" />
+		<Unit filename="include_lib/system/apple_dock/iAP2.h" />
+		<Unit filename="include_lib/system/apple_dock/iAP_device.h" />
+		<Unit filename="include_lib/system/apple_dock/iAP_iic.h" />
+		<Unit filename="include_lib/system/bank_switch.h" />
+		<Unit filename="include_lib/system/boot.h" />
+		<Unit filename="include_lib/system/config/config_interface.h" />
+		<Unit filename="include_lib/system/config/config_target.h" />
+		<Unit filename="include_lib/system/config/config_transport.h" />
+		<Unit filename="include_lib/system/crypto_toolbox/Crypto_hash.h" />
+		<Unit filename="include_lib/system/crypto_toolbox/aes_cmac.h" />
+		<Unit filename="include_lib/system/crypto_toolbox/bigint.h" />
+		<Unit filename="include_lib/system/crypto_toolbox/bigint_impl.h" />
+		<Unit filename="include_lib/system/crypto_toolbox/crypto.h" />
+		<Unit filename="include_lib/system/crypto_toolbox/ecdh.h" />
+		<Unit filename="include_lib/system/crypto_toolbox/endian.h" />
+		<Unit filename="include_lib/system/crypto_toolbox/hmac.h" />
+		<Unit filename="include_lib/system/crypto_toolbox/micro-ecc/uECC_new.h" />
+		<Unit filename="include_lib/system/crypto_toolbox/rijndael.h" />
+		<Unit filename="include_lib/system/crypto_toolbox/sha256.h" />
+		<Unit filename="include_lib/system/database.h" />
+		<Unit filename="include_lib/system/debug.h" />
+		<Unit filename="include_lib/system/device/adkey.h" />
+		<Unit filename="include_lib/system/device/device.h" />
+		<Unit filename="include_lib/system/device/device_drive.h" />
+		<Unit filename="include_lib/system/device/includes.h" />
+		<Unit filename="include_lib/system/device/ioctl_cmds.h" />
+		<Unit filename="include_lib/system/device/iokey.h" />
+		<Unit filename="include_lib/system/device/irkey.h" />
+		<Unit filename="include_lib/system/device/key_driver.h" />
+		<Unit filename="include_lib/system/device/rdec_key.h" />
+		<Unit filename="include_lib/system/device/slidekey.h" />
+		<Unit filename="include_lib/system/device/tent600_key.h" />
+		<Unit filename="include_lib/system/device/touch_key.h" />
+		<Unit filename="include_lib/system/device/vm.h" />
+		<Unit filename="include_lib/system/event.h" />
+		<Unit filename="include_lib/system/fs/fs.h" />
+		<Unit filename="include_lib/system/fs/fs_file_name.h" />
+		<Unit filename="include_lib/system/fs/sdfile.h" />
+		<Unit filename="include_lib/system/fs/virfat_flash.h" />
+		<Unit filename="include_lib/system/generic/ascii.h" />
+		<Unit filename="include_lib/system/generic/atomic.h" />
+		<Unit filename="include_lib/system/generic/circular_buf.h" />
+		<Unit filename="include_lib/system/generic/cpu.h" />
+		<Unit filename="include_lib/system/generic/debug_lite.h" />
+		<Unit filename="include_lib/system/generic/errno-base.h" />
+		<Unit filename="include_lib/system/generic/gpio.h" />
+		<Unit filename="include_lib/system/generic/includes.h" />
+		<Unit filename="include_lib/system/generic/index.h" />
+		<Unit filename="include_lib/system/generic/ioctl.h" />
+		<Unit filename="include_lib/system/generic/irq.h" />
+		<Unit filename="include_lib/system/generic/jiffies.h" />
+		<Unit filename="include_lib/system/generic/lbuf.h" />
+		<Unit filename="include_lib/system/generic/lbuf_lite.h" />
+		<Unit filename="include_lib/system/generic/list.h" />
+		<Unit filename="include_lib/system/generic/log.h" />
+		<Unit filename="include_lib/system/generic/printf.h" />
+		<Unit filename="include_lib/system/generic/rect.h" />
+		<Unit filename="include_lib/system/generic/typedef.h" />
+		<Unit filename="include_lib/system/generic/version.h" />
+		<Unit filename="include_lib/system/includes.h" />
+		<Unit filename="include_lib/system/init.h" />
+		<Unit filename="include_lib/system/malloc.h" />
+		<Unit filename="include_lib/system/os/FreeRTOS/FreeRTOS.h" />
+		<Unit filename="include_lib/system/os/FreeRTOS/FreeRTOSConfig.h" />
+		<Unit filename="include_lib/system/os/FreeRTOS/deprecated_definitions.h" />
+		<Unit filename="include_lib/system/os/FreeRTOS/list.h" />
+		<Unit filename="include_lib/system/os/FreeRTOS/mpu_wrappers.h" />
+		<Unit filename="include_lib/system/os/FreeRTOS/pi32v2/portmacro.h" />
+		<Unit filename="include_lib/system/os/FreeRTOS/portable.h" />
+		<Unit filename="include_lib/system/os/FreeRTOS/projdefs.h" />
+		<Unit filename="include_lib/system/os/FreeRTOS/queue.h" />
+		<Unit filename="include_lib/system/os/FreeRTOS/semphr.h" />
+		<Unit filename="include_lib/system/os/FreeRTOS/task.h" />
+		<Unit filename="include_lib/system/os/os_api.h" />
+		<Unit filename="include_lib/system/os/os_cpu.h" />
+		<Unit filename="include_lib/system/os/os_error.h" />
+		<Unit filename="include_lib/system/os/os_type.h" />
+		<Unit filename="include_lib/system/power_manage.h" />
+		<Unit filename="include_lib/system/server/server_core.h" />
+		<Unit filename="include_lib/system/spi/nor_fs.h" />
+		<Unit filename="include_lib/system/spinlock.h" />
+		<Unit filename="include_lib/system/sys_time.h" />
+		<Unit filename="include_lib/system/syscfg_id.h" />
+		<Unit filename="include_lib/system/task.h" />
+		<Unit filename="include_lib/system/timer.h" />
+		<Unit filename="include_lib/system/ui/font/font_all.h" />
+		<Unit filename="include_lib/system/ui/font/font_sdfs.h" />
+		<Unit filename="include_lib/system/ui/font/font_textout.h" />
+		<Unit filename="include_lib/system/ui/font/language_list.h" />
+		<Unit filename="include_lib/system/ui/includes.h" />
+		<Unit filename="include_lib/system/ui/res/font_ascii.h" />
+		<Unit filename="include_lib/system/ui/res/resfile.h" />
+		<Unit filename="include_lib/system/ui/res/rle.h" />
+		<Unit filename="include_lib/system/ui/ui/control.h" />
+		<Unit filename="include_lib/system/ui/ui/layer.h" />
+		<Unit filename="include_lib/system/ui/ui/layout.h" />
+		<Unit filename="include_lib/system/ui/ui/lyrics.h" />
+		<Unit filename="include_lib/system/ui/ui/p.h" />
+		<Unit filename="include_lib/system/ui/ui/ui.h" />
+		<Unit filename="include_lib/system/ui/ui/ui_battery.h" />
+		<Unit filename="include_lib/system/ui/ui/ui_browser.h" />
+		<Unit filename="include_lib/system/ui/ui/ui_button.h" />
+		<Unit filename="include_lib/system/ui/ui/ui_camera.h" />
+		<Unit filename="include_lib/system/ui/ui/ui_core.h" />
+		<Unit filename="include_lib/system/ui/ui/ui_grid.h" />
+		<Unit filename="include_lib/system/ui/ui/ui_number.h" />
+		<Unit filename="include_lib/system/ui/ui/ui_pic.h" />
+		<Unit filename="include_lib/system/ui/ui/ui_progress.h" />
+		<Unit filename="include_lib/system/ui/ui/ui_progress_multi.h" />
+		<Unit filename="include_lib/system/ui/ui/ui_rotate.h" />
+		<Unit filename="include_lib/system/ui/ui/ui_slider.h" />
+		<Unit filename="include_lib/system/ui/ui/ui_slider_vert.h" />
+		<Unit filename="include_lib/system/ui/ui/ui_text.h" />
+		<Unit filename="include_lib/system/ui/ui/ui_time.h" />
+		<Unit filename="include_lib/system/ui/ui/ui_watch.h" />
+		<Unit filename="include_lib/system/ui/ui/window.h" />
+		<Unit filename="include_lib/system/ui/ui_simple/ui_res.h" />
+		<Unit filename="include_lib/system/user_cfg.h" />
+		<Unit filename="include_lib/system/wait.h" />
+		<Unit filename="include_lib/update/dual_bank_updata_api.h" />
+		<Unit filename="include_lib/update/uart_update.h" />
+		<Unit filename="include_lib/update/update.h" />
+		<Unit filename="include_lib/update/update_loader_download.h" />
+		<Unit filename="src/tool_kws_gpio.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Extensions>
+			<lib_finder disable_auto="1" />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>

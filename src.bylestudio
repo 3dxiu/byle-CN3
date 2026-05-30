@@ -1,0 +1,109 @@
+{
+  "type": "kws_box",
+  "sdk": "kwsbox",
+  "chip": "bylel6",
+  "version": "1.0.0",
+  "ingoreConfig": false,
+  "pack": "bylesdk",
+  "patch": {
+    "title": "",
+    "sn": 0,
+    "path": ""
+  },
+  "tabform": [
+    {
+      "type": 1,
+      "fileName": "src\\bylesdk配置.json",
+      "binName": "bylesdk.bin",
+      "showName": "bylesdk配置",
+      "showMenu": false
+    },
+	{
+      "type": 1,
+      "fileName": "src\\语音识别配置.json",
+      "binName": "kws.bin",
+      "showName": "语音识别配置",
+      "showMenu": false
+    },
+    {
+      "type": 1,
+      "fileName": "src\\板级配置.json",
+      "binName": "boardcfg.bin",
+      "showName": "板级配置",
+      "showMenu": false
+    },
+    {
+      "type": 1,
+      "fileName": "src\\音乐模式配置.json",
+      "binName": "modecfg.bin",
+      "showName": "音乐模式配置",
+      "showMenu": false
+    },
+    {
+      "type": 1,
+      "fileName": "src\\按键配置.json",
+      "binName": "keycfg.bin",
+      "showName": "按键配置",
+      "showMenu": false
+    },
+    {
+      "type": 1,
+      "fileName": "src\\电源配置.json",
+      "binName": "powercfg.bin",
+      "showName": "电源配置",
+      "showMenu": false
+    },
+    {
+      "type": 1,
+      "fileName": "src\\LED配置.json",
+      "binName": "ledcfg.bin",
+      "showName": "LED指示灯配置",
+      "eventSource": true,
+      "showMenu": false
+    },
+    {
+      "type": 1,
+      "fileName": "src\\UI配置.json",
+      "binName": "uicfg.bin",
+      "showName": "显示屏配置",
+      "showMenu": false
+    },
+    {
+      "type": 1,
+      "fileName": "src\\蓝牙配置.json",
+      "binName": "btcfg.bin",
+      "showName": "蓝牙配置",
+      "showMenu": false
+    },
+    {
+      "type": 1,
+      "fileName": "src\\音频配置.json",
+      "binName": "audiocfg.bin",
+      "showName": "音频配置",
+      "showMenu": false
+    },
+    {
+      "type": 1,
+      "fileName": "src\\升级配置.json",
+      "binName": "updatecfg.bin",
+      "showName": "OTA升级配置",
+      "showMenu": false
+    },
+    {
+      "type": 1,
+      "fileName": "src\\固件下载配置.json",
+      "binName": "flashcfg.bin",
+      "showName": "固件下载",
+      "showMenu": false
+    }
+    
+    
+  ],
+  "create_time": "2024-04-21T03:24:05.526Z",
+  "update_time": "2024-04-21T03:24:05.526Z",
+  "standardPatch": "1.0.0",
+  "makePromptPath": ".\\make_file.bat",
+  "lastOpenToolVersion": "3.9.11",
+  "lastStencilFlowTime": "2024-06-28T10:57:00.0679116+08:00",
+  "fileCacheMap": {}
+}

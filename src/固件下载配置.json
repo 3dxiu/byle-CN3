@@ -1,0 +1,322 @@
+{
+  "fields": [
+    {
+      "__config__": {
+        "layout": "rowFormItem",
+        "tag": "group",
+        "tagIcon": "row",
+        "layoutTree": true,
+        "componentName": "固件下载",
+        "showComponentName": true,
+        "dataType": [],
+        "document": "https://element.eleme.cn/#/zh-CN/component/layout#row-attributes",
+        "template": "",
+        "span": 24,
+        "formId": 147,
+        "renderKey": "1471646373916646",
+        "children": [
+          {
+            "__config__": {
+              "label": "解密sdkid",
+              "labelWidth": 160,
+              "showLabel": true,
+              "changeTag": true,
+              "tag": "el-input",
+              "tagIcon": "input",
+              "bl-type": "flash",
+              "bl-param": "-uuid",
+              "defaultValue": "",
+              "required": false,
+              "layout": "colFormItem",
+              "span": 10,
+              "regList": [],
+              "dataType": [
+                "string"
+              ],
+              "formId": 151,
+              "renderKey": "1511676943356315",
+              "eventField": [],
+              "originValue": "需填写固件解密sdkid",
+              "emptyValue": ""
+            },
+            "__slot__": {
+              "prepend": "",
+              "append": ""
+            },
+            "placeholder": "需填写固件解密sdkid",
+            "style": {
+              "width": "120%"
+            },
+            "click": {
+              "cmd": "make",
+              "dir": "MakePage"
+            },
+            "clearable": true,
+            "prefix-icon": "",
+            "suffix-icon": "",
+            "maxlength": null,
+            "show-word-limit": false,
+            "readonly": false,
+            "disabled": false,
+            "id": "id_3676943356315_23",
+            "__vModel__": "field151"
+          },
+          {
+            "__config__": {
+              "label": "固件",
+              "tag": "byle-upload",
+              "tagIcon": "upload",
+              "btn-label": "选取",
+              "syncFunc": "x.split('\\\\').pop().split('_')[0]",
+              "bl-type": "flash",
+              "bl-param": "-input",
+              "defaultValue": "",
+              "span": 24,
+              "showLabel": true,
+              "labelWidth": 60,
+              "layout": "colFormItem",
+              "required": false,
+              "regList": [],
+              "changeTag": true,
+              "dataType": [
+                "string"
+              ],
+              "formId": 103,
+              "renderKey": "1031680051818019",
+              "saveWay": "",
+              "uuid": "",
+              "eventField": [],
+              "originValue": 0,
+              "tip": ""
+            },
+            "style": {},
+            "disabled": false,
+            "active-text": "",
+            "inactive-text": "",
+            "active-color": null,
+            "inactive-color": null,
+            "active-value": 1,
+            "inactive-value": 0,
+            "id": "id_1680051818013_27",
+            "__vModel__": "field103"
+          },
+          {
+            "__config__": {
+              "label": "IC类型",
+              "labelWidth": 120,
+              "showLabel": true,
+              "changeTag": true,
+              "tag": "el-input",
+              "tagIcon": "input",
+              "bl-type": "flash",
+              "bl-param": "-dev",
+              "syncValue": "byleT8",
+              "defaultValue": "byleU8",
+              "required": false,
+              "layout": "colFormItem",
+              "span": 4,
+              "regList": [],
+              "dataType": [
+                "string"
+              ],
+              "formId": 151,
+              "renderKey": "1511676943356315",
+              "saveWay": "",
+              "uuid": "",
+              "eventField": [],
+              "originValue": "byleU8",
+              "emptyValue": ""
+            },
+            "__slot__": {
+              "prepend": "",
+              "append": ""
+            },
+            "placeholder": "",
+            "style": {
+              "width": "120%"
+            },
+            "click": {
+              "cmd": "make",
+              "dir": "MakePage"
+            },
+            "clearable": true,
+            "prefix-icon": "",
+            "suffix-icon": "",
+            "maxlength": null,
+            "show-word-limit": false,
+            "readonly": false,
+            "disabled": false,
+            "id": "id_3676943356315_23",
+            "__vModel__": "field151"
+          },
+          {
+            "__config__": {
+              "label": "",
+              "showLabel": true,
+              "labelWidth": "",
+              "tag": "el-radio-group",
+              "tagIcon": "radio",
+              "bl-type": "flash",
+              "bl-param": "-format",
+              "layout": "colFormItem",
+              "span": 24,
+              "required": false,
+              "regList": [],
+              "changeTag": true,
+              "searchSource": false,
+              "dataType": [
+                "macro"
+              ],
+              "formId": 794,
+              "renderKey": "7941679052641502",
+              "saveWay": "",
+              "uuid": "",
+              "originValue": "JL_BT_TAG",
+              "defaultValue": "all",
+              "emptyValue": "JL_BT_TAG",
+              "eventField": [],
+              "formItemWidth": ""
+            },
+            "__slot__": {
+              "options": [
+                {
+                  "label": "擦除vm",
+                  "value": "vm"
+                },
+                {
+                  "label": "擦除整个flash",
+                  "value": "all"
+                }
+              ]
+            },
+            "style": {
+              "width": ""
+            },
+            "size": "medium",
+            "disabled": false,
+            "id": "id_1679052641502_1",
+            "__vModel__": "field794"
+          },
+          {
+            "__config__": {
+              "label": "成功后复位",
+              "tag": "el-switch",
+              "tagIcon": "switch",
+              "bl-type": "flash",
+              "bl-param": "-reboot 2000",
+              "defaultValue": 0,
+              "span": 5,
+              "showLabel": true,
+              "labelWidth": "",
+              "layout": "colFormItem",
+              "required": false,
+              "regList": [],
+              "changeTag": true,
+              "dataType": [
+                "8"
+              ],
+              "document": "https://element.eleme.cn/#/zh-CN/component/switch",
+              "formId": 179,
+              "renderKey": "1791654071811324",
+              "saveWay": "macro",
+              "uuid": "",
+              "eventField": [],
+              "originValue": 0
+            },
+            "style": {},
+            "disabled": false,
+            "active-text": "",
+            "inactive-text": "",
+            "active-color": null,
+            "inactive-color": null,
+            "active-value": 1,
+            "inactive-value": 0,
+            "__vModel__": "field179",
+            "id": "id_1654071811324_8"
+          },
+          {
+            "__config__": {
+              "label": "固件",
+              "labelWidth": 120,
+              "showLabel": true,
+              "changeTag": true,
+              "tag": "el-button",
+              "tagIcon": "input",
+              "bl-type": "flash",
+              "bl-cmd": ".\\byletools\\download_flash.bat",
+              "bl-end": true,
+              "defaultValue": "",
+              "required": false,
+              "layout": "colFormItem",
+              "span": 10,
+              "regList": [],
+              "dataType": [
+                "string"
+              ],
+              "formId": 151,
+              "renderKey": "1511676943356315",
+              "saveWay": "macro",
+              "uuid": "BYLE_SDK_USE_ID",
+              "eventField": [],
+              "originValue": "需填写自己的id",
+              "emptyValue": ""
+            },
+            "__slot__": {
+              "prepend": "",
+              "append": ""
+            },
+            "placeholder": "需填写自己的id",
+            "style": {
+              "width": "120%"
+            },
+            "btn-label": "烧录",
+            "click": {
+              "cmd": ".\\byletools\\download_flash.bat -uuid \"\" -input \"\" -dev \"byleU8\" -format all  ",
+              "dir": "MakePage"
+            },
+            "type": "primary",
+            "clearable": true,
+            "prefix-icon": "",
+            "suffix-icon": "",
+            "maxlength": null,
+            "show-word-limit": false,
+            "readonly": false,
+            "disabled": false,
+            "id": "id_3676943356315_23",
+            "__vModel__": "field151"
+          }
+        ],
+        "uuid": "",
+        "saveWay": "",
+        "disable": false,
+        "eventField": [],
+        "formItemWidth": "",
+        "tipAlways": false,
+        "showResetBtn": false,
+        "expand": 2
+      },
+      "type": "default",
+      "justify": "start",
+      "align": "top",
+      "style": {
+        "height": "400px",
+        "paddingLeft": "0px"
+      },
+      "id": "id_1647484466450_52",
+      "show-text": false
+    }
+  ],
+  "formName": "固件升级配置",
+  "output": "./src/tool_dowmload_define.h",
+  "formRef": "elForm",
+  "formModel": "formData",
+  "size": "small",
+  "labelPosition": "right",
+  "labelWidth": 100,
+  "formRules": "rules",
+  "gutter": 15,
+  "disabled": false,
+  "span": 6,
+  "formBtns": false,
+  "maxFormId": 464
+}

@@ -1,0 +1,1 @@
+.\byletools\ByleFlashTool.exe %*

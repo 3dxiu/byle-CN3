@@ -1,0 +1,1157 @@
+{
+  "fields": [
+    {
+      "__config__": {
+        "layout": "rowFormItem",
+        "tag": "group",
+        "tagIcon": "row",
+        "layoutTree": true,
+        "componentName": "APP模式配置",
+        "enableUuid": "",
+        "showComponentName": true,
+        "dataType": [
+          "8",
+          "1"
+        ],
+        "template": "",
+        "span": 24,
+        "formId": 101,
+        "renderKey": "1011675221888158",
+        "children": [
+          {
+            "__config__": {
+              "layout": "rowFormItem",
+              "tag": "group",
+              "tagIcon": "row",
+              "layoutTree": true,
+              "componentName": "row_811",
+              "enableUuid": "",
+              "showComponentName": false,
+              "dataType": [
+                "8",
+                "1"
+              ],
+              "template": "",
+              "span": 24,
+              "formId": 811,
+              "renderKey": "8111679734586550",
+              "children": [
+                {
+                  "__config__": {
+                    "label": "蓝牙模式(蓝牙音乐才打开)",
+                    "tag": "el-switch",
+                    "tagIcon": "switch",
+                    "defaultValue": 0,
+                    "span": 8,
+                    "showLabel": true,
+                    "labelWidth": 200,
+                    "layout": "colFormItem",
+                    "required": false,
+                    "regList": [],
+                    "changeTag": true,
+                    "dataType": [
+                      "8",
+                      "1"
+                    ],
+                    "formId": 103,
+                    "renderKey": "1031675233948298",
+                    "saveWay": "macro",
+                    "uuid": "TCFG_APP_BT_EN",
+                    "paddingLeft": "",
+                    "originValue": 1,
+                    "eventField": []
+                  },
+                  "style": {},
+                  "disabled": false,
+                  "active-text": "",
+                  "inactive-text": "",
+                  "active-color": null,
+                  "inactive-color": null,
+                  "active-value": 1,
+                  "inactive-value": 0,
+                  "id": "id_1675233948298_1",
+                  "__vModel__": "field103"
+                },
+                {
+                  "__config__": {
+                    "label": "音乐模式(U盘/SD卡)",
+                    "tag": "el-switch",
+                    "tagIcon": "switch",
+                    "defaultValue": 0,
+                    "span": 8,
+                    "showLabel": true,
+                    "labelWidth": null,
+                    "layout": "colFormItem",
+                    "required": false,
+                    "regList": [],
+                    "changeTag": true,
+                    "dataType": [
+                      "8",
+                      "1"
+                    ],
+                    "formId": 104,
+                    "renderKey": "1041675234141804",
+                    "saveWay": "macro",
+                    "uuid": "TCFG_APP_MUSIC_EN",
+                    "tipAlways": false,
+                    "originValue": 1
+                  },
+                  "style": {},
+                  "disabled": false,
+                  "active-text": "",
+                  "inactive-text": "",
+                  "active-color": null,
+                  "inactive-color": null,
+                  "active-value": 1,
+                  "inactive-value": 0,
+                  "id": "id_1675234141804_2",
+                  "__vModel__": "field104"
+                },
+                {
+                  "__config__": {
+                    "label": "LINEIN模式",
+                    "tag": "el-switch",
+                    "tagIcon": "switch",
+                    "defaultValue": 0,
+                    "span": 4,
+                    "showLabel": true,
+                    "labelWidth": null,
+                    "layout": "colFormItem",
+                    "required": false,
+                    "regList": [],
+                    "changeTag": true,
+                    "dataType": [
+                      "8",
+                      "1"
+                    ],
+                    "formId": 105,
+                    "renderKey": "1051675235062540",
+                    "saveWay": "macro",
+                    "uuid": "TCFG_APP_LINEIN_EN",
+                    "tipAlways": false,
+                    "originValue": 1
+                  },
+                  "style": {},
+                  "disabled": false,
+                  "active-text": "",
+                  "inactive-text": "",
+                  "active-color": null,
+                  "inactive-color": null,
+                  "active-value": 1,
+                  "inactive-value": 0,
+                  "id": "id_1675235062540_3",
+                  "__vModel__": "field105"
+                },
+                {
+                  "__config__": {
+                    "label": "FM模式",
+                    "tag": "el-switch",
+                    "tagIcon": "switch",
+                    "defaultValue": 0,
+                    "span": 4,
+                    "showLabel": true,
+                    "labelWidth": null,
+                    "layout": "colFormItem",
+                    "required": false,
+                    "regList": [],
+                    "changeTag": true,
+                    "dataType": [
+                      "8",
+                      "1"
+                    ],
+                    "formId": 107,
+                    "renderKey": "1071675235185764",
+                    "saveWay": "macro",
+                    "uuid": "TCFG_APP_FM_EN",
+                    "originValue": 1
+                  },
+                  "style": {},
+                  "disabled": false,
+                  "active-text": "",
+                  "inactive-text": "",
+                  "active-color": null,
+                  "inactive-color": null,
+                  "active-value": 1,
+                  "inactive-value": 0,
+                  "id": "id_1675235185764_5",
+                  "__vModel__": "field107"
+                }
+              ],
+              "eventField": []
+            },
+            "type": "default",
+            "justify": "start",
+            "align": "top",
+            "style": {
+              "height": "60px",
+              "paddingLeft": "0px"
+            },
+            "id": "id_1679554586550_2"
+          },
+          {
+            "__config__": {
+              "layout": "rowFormItem",
+              "tag": "group",
+              "tagIcon": "row",
+              "layoutTree": true,
+              "componentName": "row_811",
+              "enableUuid": "",
+              "showComponentName": false,
+              "dataType": [
+                "8",
+                "1"
+              ],
+              "template": "",
+              "span": 24,
+              "formId": 811,
+              "renderKey": "8111679734586550",
+              "children": [
+                {
+                  "__config__": {
+                    "label": "SPDIF模式",
+                    "tag": "el-switch",
+                    "tagIcon": "switch",
+                    "defaultValue": 0,
+                    "span": 4,
+                    "showLabel": true,
+                    "labelWidth": null,
+                    "layout": "colFormItem",
+                    "required": false,
+                    "regList": [],
+                    "changeTag": true,
+                    "dataType": [
+                      "8",
+                      "1"
+                    ],
+                    "formId": 108,
+                    "renderKey": "1081675235224878",
+                    "originValue": 1,
+                    "saveWay": "macro",
+                    "uuid": "TCFG_APP_SPDIF_EN"
+                  },
+                  "style": {},
+                  "disabled": false,
+                  "active-text": "",
+                  "inactive-text": "",
+                  "active-color": null,
+                  "inactive-color": null,
+                  "active-value": 1,
+                  "inactive-value": 0,
+                  "id": "id_1675235224878_6",
+                  "__vModel__": "field108"
+                },
+                {
+                  "__config__": {
+                    "label": "PC模式",
+                    "tag": "el-switch",
+                    "tagIcon": "switch",
+                    "defaultValue": 0,
+                    "span": 4,
+                    "showLabel": true,
+                    "labelWidth": null,
+                    "layout": "colFormItem",
+                    "required": false,
+                    "regList": [],
+                    "changeTag": true,
+                    "dataType": [
+                      "8",
+                      "1"
+                    ],
+                    "formId": 162,
+                    "renderKey": "1621688214753243",
+                    "originValue": 0,
+                    "saveWay": "macro",
+                    "uuid": "TCFG_APP_PC_EN",
+                    "eventField": []
+                  },
+                  "style": {},
+                  "disabled": false,
+                  "active-text": "",
+                  "inactive-text": "",
+                  "active-color": null,
+                  "inactive-color": null,
+                  "active-value": 1,
+                  "inactive-value": 0,
+                  "id": "id_1694249791169_0",
+                  "__vModel__": "field162"
+                },
+                {
+                  "__config__": {
+                    "label": "录音模式",
+                    "tag": "el-switch",
+                    "tagIcon": "switch",
+                    "defaultValue": 0,
+                    "span": 4,
+                    "showLabel": true,
+                    "labelWidth": null,
+                    "layout": "colFormItem",
+                    "required": false,
+                    "regList": [],
+                    "changeTag": true,
+                    "status": 0,
+                    "dataType": [
+                      "8",
+                      "1"
+                    ],
+                    "formId": 170,
+                    "renderKey": "1701702539762956",
+                    "uuid": "TCFG_APP_RECORD_EN",
+                    "saveWay": "macro",
+                    "eventField": []
+                  },
+                  "style": {},
+                  "disabled": true,
+                  "active-text": "",
+                  "inactive-text": "",
+                  "active-color": null,
+                  "inactive-color": null,
+                  "active-value": 1,
+                  "inactive-value": 0,
+                  "id": "id_1702539762956_7",
+                  "__vModel__": "field170"
+                }
+              ],
+              "eventField": []
+            },
+            "type": "default",
+            "justify": "start",
+            "align": "top",
+            "style": {
+              "height": "60px",
+              "paddingLeft": "0px"
+            },
+            "id": "id_1679554586550_2"
+          }
+        ],
+        "eventField": []
+      },
+      "type": "default",
+      "justify": "start",
+      "align": "top",
+      "style": {
+        "height": "150px",
+        "paddingLeft": "0px"
+      },
+      "id": "id_1675221888158_0"
+    },
+    {
+      "__config__": {
+        "layout": "rowFormItem",
+        "tag": "group",
+        "tagIcon": "row",
+        "layoutTree": true,
+        "componentName": "K歌配置",
+        "enableUuid": "",
+        "showComponentName": true,
+        "dataType": [
+          "8",
+          "1"
+        ],
+        "status": 0,
+        "template": "",
+        "span": 24,
+        "formId": 163,
+        "renderKey": "1631684402101817",
+        "children": [
+          {
+            "__config__": {
+              "layout": "rowFormItem",
+              "tag": "group",
+              "tagIcon": "row",
+              "layoutTree": true,
+              "componentName": "row_811",
+              "enableUuid": "",
+              "showComponentName": false,
+              "dataType": [
+                "8",
+                "1"
+              ],
+              "template": "",
+              "span": 24,
+              "formId": 811,
+              "renderKey": "8111679734586550",
+              "children": [
+                {
+                  "__config__": {
+                    "label": "混响使能",
+                    "tag": "el-switch",
+                    "tagIcon": "switch",
+                    "defaultValue": 0,
+                    "span": 4,
+                    "showLabel": true,
+                    "labelWidth": null,
+                    "layout": "colFormItem",
+                    "required": false,
+                    "regList": [],
+                    "changeTag": true,
+                    "status": 0,
+                    "dataType": [
+                      "8",
+                      "1"
+                    ],
+                    "formId": 163,
+                    "renderKey": "1631684402134471",
+                    "eventField": [],
+                    "saveWay": "macro",
+                    "uuid": "TCFG_MIC_EFFECT_ENABLE",
+                    "originValue": 0
+                  },
+                  "style": {},
+                  "disabled": false,
+                  "active-text": "",
+                  "inactive-text": "",
+                  "active-color": null,
+                  "inactive-color": null,
+                  "active-value": 1,
+                  "inactive-value": 0,
+                  "id": "id_1684402134471_3",
+                  "__vModel__": ""
+                },
+                {
+                  "__config__": {
+                    "label": "闪避使能",
+                    "tag": "el-switch",
+                    "tagIcon": "switch",
+                    "defaultValue": 0,
+                    "span": 4,
+                    "showLabel": true,
+                    "labelWidth": null,
+                    "layout": "colFormItem",
+                    "required": false,
+                    "regList": [],
+                    "changeTag": true,
+                    "status": 0,
+                    "dataType": [
+                      "8",
+                      "1"
+                    ],
+                    "formId": 163,
+                    "renderKey": "1631684402134471",
+                    "eventField": [],
+                    "saveWay": "macro",
+                    "uuid": "TCFG_MIC_DODGE_EN",
+                    "originValue": 0
+                  },
+                  "style": {},
+                  "disabled": false,
+                  "active-text": "",
+                  "inactive-text": "",
+                  "active-color": null,
+                  "inactive-color": null,
+                  "active-value": 1,
+                  "inactive-value": 0,
+                  "id": "id_1654402134471_3",
+                  "__vModel__": ""
+                },
+                {
+                  "__config__": {
+                    "label": "变声使能",
+                    "tag": "el-switch",
+                    "tagIcon": "switch",
+                    "defaultValue": 0,
+                    "span": 44,
+                    "showLabel": true,
+                    "labelWidth": null,
+                    "layout": "colFormItem",
+                    "required": false,
+                    "regList": [],
+                    "changeTag": true,
+                    "status": 0,
+                    "dataType": [
+                      "8",
+                      "1"
+                    ],
+                    "formId": 163,
+                    "renderKey": "1631684402134471",
+                    "eventField": [],
+                    "saveWay": "macro",
+                    "uuid": "TCFG_MIC_VOICE_CHANGER_ENABLE",
+                    "originValue": 0
+                  },
+                  "style": {},
+                  "disabled": false,
+                  "active-text": "",
+                  "inactive-text": "",
+                  "active-color": null,
+                  "inactive-color": null,
+                  "active-value": 1,
+                  "inactive-value": 0,
+                  "id": "id_1654402134471_7",
+                  "__vModel__": ""
+                },
+                {
+                  "__config__": {
+                    "label": "人声消除使能",
+                    "tag": "el-switch",
+                    "tagIcon": "switch",
+                    "defaultValue": 0,
+                    "span": 6,
+                    "showLabel": true,
+                    "labelWidth": null,
+                    "layout": "colFormItem",
+                    "required": false,
+                    "regList": [],
+                    "changeTag": true,
+                    "status": 0,
+                    "dataType": [
+                      "8",
+                      "1"
+                    ],
+                    "formId": 163,
+                    "renderKey": "1631684402134471",
+                    "eventField": [],
+                    "saveWay": "macro",
+                    "uuid": "AUDIO_VOCAL_REMOVE_EN",
+                    "originValue": 0
+                  },
+                  "style": {},
+                  "disabled": false,
+                  "active-text": "",
+                  "inactive-text": "",
+                  "active-color": null,
+                  "inactive-color": null,
+                  "active-value": 1,
+                  "inactive-value": 0,
+                  "id": "id_1654402134471_7",
+                  "__vModel__": ""
+                }
+              ],
+              "eventField": []
+            },
+            "type": "default",
+            "justify": "start",
+            "align": "top",
+            "style": {
+              "height": "60px",
+              "paddingLeft": "0px"
+            },
+            "id": "id_1679554586550_2"
+          },
+          {
+            "__config__": {
+              "label": "mic采样率",
+              "showLabel": true,
+              "labelWidth": 100,
+              "tag": "el-select",
+              "tagIcon": "select",
+              "layout": "colFormItem",
+              "span": 18,
+              "required": true,
+              "regList": [],
+              "changeTag": true,
+              "searchSource": false,
+              "dataType": [
+                "32"
+              ],
+              "document": "https://element.eleme.cn/#/zh-CN/component/select",
+              "formId": 102,
+              "renderKey": "1021683874753190",
+              "tip": "采样率大，cpu要求高",
+              "saveWay": "macro",
+              "defaultValue": 16000,
+              "uuid": "MIC_EFFECT_SAMPLERATE",
+              "eventField": [],
+              "formItemWidth": "100%",
+              "originValue": 44100
+            },
+            "__slot__": {
+              "options": [
+                {
+                  "label": "8000Hz",
+                  "disabled": false,
+                  "value": 8000
+                },
+                {
+                  "label": "16000Hz",
+                  "disabled": false,
+                  "value": 16000
+                },
+                {
+                  "label": "32000Hz",
+                  "disabled": false,
+                  "value": 32000
+                },
+                {
+                  "label": "44100Hz",
+                  "value": 44100,
+                  "hide": false,
+                  "disabled": false
+                },
+                {
+                  "label": "48000Hz",
+                  "value": 48000,
+                  "hide": false,
+                  "disabled": false
+                }
+              ]
+            },
+            "placeholder": "请选择采样率",
+            "style": {
+              "width": "30%"
+            },
+            "clearable": false,
+            "disabled": false,
+            "filterable": false,
+            "multiple": false,
+            "__vModel__": "field102",
+            "id": "id_1683874753190_1"
+          }
+        ],
+        "eventField": []
+      },
+      "type": "default",
+      "justify": "start",
+      "align": "top",
+      "style": {
+        "height": "100px",
+        "paddingLeft": "0px"
+      },
+      "id": "id_1684402101817_2"
+    },
+    {
+      "__config__": {
+        "layout": "rowFormItem",
+        "tag": "group",
+        "tagIcon": "row",
+        "layoutTree": true,
+        "componentName": "音乐播放配置",
+        "enableUuid": "",
+        "showComponentName": true,
+        "dataType": [
+          "8",
+          "1"
+        ],
+        "status": 0,
+        "template": "",
+        "span": 24,
+        "formId": 159,
+        "renderKey": "1591681882799935",
+        "children": [
+          {
+            "__config__": {
+              "layout": "rowFormItem",
+              "tag": "group",
+              "tagIcon": "row",
+              "layoutTree": true,
+              "componentName": "row_145",
+              "enableUuid": "",
+              "showComponentName": false,
+              "dataType": [
+                "8",
+                "1"
+              ],
+              "template": "",
+              "span": 24,
+              "formId": 145,
+              "renderKey": "1451676942987159",
+              "children": [
+                {
+                  "__config__": {
+                    "label": "ID3_V2",
+                    "tag": "el-switch",
+                    "tagIcon": "switch",
+                    "defaultValue": 1,
+                    "span": 5,
+                    "showLabel": true,
+                    "labelWidth": 100,
+                    "layout": "colFormItem",
+                    "required": false,
+                    "regList": [],
+                    "changeTag": true,
+                    "dataType": [
+                      "8",
+                      "1"
+                    ],
+                    "formId": 142,
+                    "renderKey": "1421676942853458",
+                    "saveWay": "macro",
+                    "uuid": "TCFG_DEC_ID3_V2_ENABLE",
+                    "eventField": []
+                  },
+                  "style": {},
+                  "disabled": false,
+                  "active-text": "",
+                  "inactive-text": "",
+                  "active-color": null,
+                  "inactive-color": null,
+                  "active-value": 1,
+                  "inactive-value": 0,
+                  "id": "id_1676942853458_14",
+                  "__vModel__": "field142"
+                },
+                {
+                  "__config__": {
+                    "label": "ID3_V1",
+                    "tag": "el-switch",
+                    "tagIcon": "switch",
+                    "defaultValue": 1,
+                    "span": 5,
+                    "showLabel": true,
+                    "labelWidth": 100,
+                    "layout": "colFormItem",
+                    "required": false,
+                    "regList": [],
+                    "changeTag": true,
+                    "dataType": [
+                      "8",
+                      "1"
+                    ],
+                    "formId": 141,
+                    "renderKey": "1411676942805861",
+                    "saveWay": "macro",
+                    "uuid": "TCFG_DEC_ID3_V1_ENABLE",
+                    "eventField": []
+                  },
+                  "style": {},
+                  "disabled": false,
+                  "active-text": "",
+                  "inactive-text": "",
+                  "active-color": null,
+                  "inactive-color": null,
+                  "active-value": 1,
+                  "inactive-value": 0,
+                  "id": "id_1676942805861_13",
+                  "__vModel__": "field141"
+                }
+              ],
+              "eventField": []
+            },
+            "type": "default",
+            "justify": "start",
+            "align": "top",
+            "style": {
+              "height": "70px",
+              "paddingLeft": "0px"
+            },
+            "id": "id_1676942987159_17"
+          },
+          {
+            "__config__": {
+              "layout": "rowFormItem",
+              "tag": "group",
+              "tagIcon": "row",
+              "layoutTree": true,
+              "componentName": "row_161",
+              "enableUuid": "",
+              "showComponentName": false,
+              "dataType": [
+                "8",
+                "1"
+              ],
+              "template": "",
+              "span": 24,
+              "formId": 161,
+              "renderKey": "1611681883422602",
+              "children": [
+                {
+                  "__config__": {
+                    "label": "无缝循环播放",
+                    "tag": "el-switch",
+                    "tagIcon": "switch",
+                    "defaultValue": 0,
+                    "span": 8,
+                    "showLabel": true,
+                    "labelWidth": 100,
+                    "layout": "colFormItem",
+                    "required": false,
+                    "regList": [],
+                    "changeTag": true,
+                    "dataType": [
+                      "8",
+                      "1"
+                    ],
+                    "formId": 164,
+                    "renderKey": "1641681883422602",
+                    "saveWay": "macro",
+                    "uuid": "FILE_DEC_REPEAT_EN",
+                    "formItemWidth": "60"
+                  },
+                  "style": {},
+                  "disabled": false,
+                  "active-text": "",
+                  "inactive-text": "",
+                  "active-color": null,
+                  "inactive-color": null,
+                  "active-value": 1,
+                  "inactive-value": 0,
+                  "id": "id_1681883422602_4",
+                  "__vModel__": "field164"
+                },
+                {
+                  "__config__": {
+                    "label": "指定时间播放",
+                    "tag": "el-switch",
+                    "tagIcon": "switch",
+                    "defaultValue": 0,
+                    "span": 8,
+                    "showLabel": true,
+                    "labelWidth": 100,
+                    "layout": "colFormItem",
+                    "required": false,
+                    "regList": [],
+                    "changeTag": true,
+                    "dataType": [
+                      "8",
+                      "1"
+                    ],
+                    "formId": 165,
+                    "renderKey": "1651681883422602",
+                    "saveWay": "macro",
+                    "uuid": "FILE_DEC_DEST_PLAY",
+                    "eventField": []
+                  },
+                  "style": {},
+                  "disabled": false,
+                  "active-text": "",
+                  "inactive-text": "",
+                  "active-color": null,
+                  "inactive-color": null,
+                  "active-value": 1,
+                  "inactive-value": 0,
+                  "id": "id_1681883422602_5",
+                  "__vModel__": "field165"
+                },
+                {
+                  "__config__": {
+                    "label": "AB点复读",
+                    "tag": "el-switch",
+                    "tagIcon": "switch",
+                    "defaultValue": 0,
+                    "span": 8,
+                    "showLabel": true,
+                    "labelWidth": 100,
+                    "layout": "colFormItem",
+                    "required": false,
+                    "regList": [],
+                    "changeTag": true,
+                    "dataType": [
+                      "8",
+                      "1"
+                    ],
+                    "formId": 166,
+                    "renderKey": "1661681883422602",
+                    "saveWay": "macro",
+                    "uuid": "FILE_DEC_AB_REPEAT_EN",
+                    "originValue": 0,
+                    "eventField": []
+                  },
+                  "style": {},
+                  "disabled": true,
+                  "active-text": "",
+                  "inactive-text": "",
+                  "active-color": null,
+                  "inactive-color": null,
+                  "active-value": 1,
+                  "inactive-value": 0,
+                  "id": "id_1681883422602_6",
+                  "__vModel__": "field166"
+                }
+              ],
+              "eventField": []
+            },
+            "type": "default",
+            "justify": "start",
+            "align": "top",
+            "style": {
+              "height": "70px",
+              "paddingLeft": "0px"
+            },
+            "id": "id_1681883422602_1"
+          },
+          {
+            "__config__": {
+              "layout": "rowFormItem",
+              "tag": "group",
+              "tagIcon": "row",
+              "layoutTree": true,
+              "componentName": "row_143",
+              "enableUuid": "",
+              "showComponentName": false,
+              "dataType": [
+                "8",
+                "1"
+              ],
+              "template": "",
+              "span": 24,
+              "formId": 143,
+              "renderKey": "1431676942881879",
+              "children": [
+                {
+                  "__config__": {
+                    "label": "加密文件播",
+                    "tag": "el-switch",
+                    "tagIcon": "switch",
+                    "defaultValue": 0,
+                    "span": 8,
+                    "showLabel": true,
+                    "labelWidth": 100,
+                    "layout": "colFormItem",
+                    "required": false,
+                    "regList": [],
+                    "changeTag": true,
+                    "dataType": [
+                      "8",
+                      "1"
+                    ],
+                    "formId": 150,
+                    "renderKey": "1501676943274003",
+                    "uuid": "TCFG_DEC_DECRYPT_ENABLE",
+                    "saveWay": "macro",
+                    "eventField": [],
+                    "formItemWidth": "100"
+                  },
+                  "style": {},
+                  "disabled": false,
+                  "active-text": "",
+                  "inactive-text": "",
+                  "active-color": null,
+                  "inactive-color": null,
+                  "active-value": 1,
+                  "inactive-value": 0,
+                  "id": "id_1676943274003_22",
+                  "__vModel__": "field150"
+                },
+                {
+                  "__config__": {
+                    "label": "加密KEY",
+                    "labelWidth": 120,
+                    "showLabel": true,
+                    "changeTag": true,
+                    "tag": "el-input",
+                    "tagIcon": "input",
+                    "defaultValue": "0x12345678",
+                    "required": false,
+                    "layout": "colFormItem",
+                    "span": 9,
+                    "regList": [],
+                    "dataType": [
+                      "macro"
+                    ],
+                    "formId": 151,
+                    "renderKey": "1511676943356315",
+                    "saveWay": "macro",
+                    "uuid": "TCFG_DEC_DECRYPT_KEY",
+                    "eventField": [],
+                    "originValue": "0x12345678",
+                    "emptyValue": "0x12345678"
+                  },
+                  "__slot__": {
+                    "prepend": "",
+                    "append": ""
+                  },
+                  "placeholder": "请输入加密KEY",
+                  "style": {
+                    "width": "100%"
+                  },
+                  "clearable": true,
+                  "prefix-icon": "",
+                  "suffix-icon": "",
+                  "maxlength": null,
+                  "show-word-limit": false,
+                  "readonly": false,
+                  "disabled": false,
+                  "id": "id_1676943356315_23",
+                  "__vModel__": "field151"
+                }
+              ],
+              "eventField": []
+            },
+            "type": "default",
+            "justify": "start",
+            "align": "top",
+            "style": {
+              "height": "70px",
+              "paddingLeft": "0px"
+            },
+            "id": "id_1676942881879_15"
+          },
+          {
+            "__config__": {
+              "layout": "rowFormItem",
+              "tag": "group",
+              "tagIcon": "row",
+              "layoutTree": true,
+              "componentName": "row_128",
+              "enableUuid": "",
+              "showComponentName": false,
+              "dataType": [
+                "8",
+                "1"
+              ],
+              "template": "",
+              "span": 24,
+              "formId": 128,
+              "renderKey": "1281677116589518",
+              "children": [
+                {
+                  "__config__": {
+                    "label": "循环播放模式是否循环所有设备",
+                    "tag": "el-switch",
+                    "tagIcon": "switch",
+                    "defaultValue": 1,
+                    "span": 10,
+                    "showLabel": true,
+                    "labelWidth": 220,
+                    "layout": "colFormItem",
+                    "required": false,
+                    "regList": [],
+                    "changeTag": true,
+                    "dataType": [
+                      "8",
+                      "1"
+                    ],
+                    "formId": 130,
+                    "renderKey": "1301677116642501",
+                    "saveWay": "macro",
+                    "uuid": "MUSIC_PLAYER_CYCLE_ALL_DEV_EN",
+                    "originValue": 1,
+                    "eventField": []
+                  },
+                  "style": {},
+                  "disabled": false,
+                  "active-text": "",
+                  "inactive-text": "",
+                  "active-color": null,
+                  "inactive-color": null,
+                  "active-value": 1,
+                  "inactive-value": 0,
+                  "id": "id_1677116642501_2",
+                  "__vModel__": "field130"
+                },
+                {
+                  "__config__": {
+                    "label": "切换文件夹播放时从第一首歌开始",
+                    "tag": "el-switch",
+                    "tagIcon": "switch",
+                    "defaultValue": 0,
+                    "span": 10,
+                    "showLabel": true,
+                    "labelWidth": 240,
+                    "layout": "colFormItem",
+                    "required": false,
+                    "regList": [],
+                    "changeTag": true,
+                    "dataType": [
+                      "8",
+                      "1"
+                    ],
+                    "formId": 131,
+                    "renderKey": "1311677116701314",
+                    "saveWay": "macro",
+                    "uuid": "MUSIC_PLAYER_PLAY_FOLDER_PREV_FIRST_FILE_EN"
+                  },
+                  "style": {},
+                  "disabled": false,
+                  "active-text": "",
+                  "inactive-text": "",
+                  "active-color": null,
+                  "inactive-color": null,
+                  "active-value": 1,
+                  "inactive-value": 0,
+                  "id": "id_1677116701314_3",
+                  "__vModel__": "field131"
+                }
+              ],
+              "eventField": []
+            },
+            "type": "default",
+            "justify": "start",
+            "align": "top",
+            "style": {
+              "height": "100px",
+              "paddingLeft": "0px"
+            },
+            "id": "id_1677116589518_0",
+            "show-text": false
+          }
+        ],
+        "eventField": []
+      },
+      "type": "default",
+      "justify": "start",
+      "align": "top",
+      "style": {
+        "height": "200px",
+        "paddingLeft": "0px"
+      },
+      "id": "id_1681882799935_1"
+    },
+    {
+      "__config__": {
+        "layout": "rowFormItem",
+        "tag": "group",
+        "tagIcon": "row",
+        "layoutTree": true,
+        "componentName": "上电挂载设备忽略时间配置",
+        "enableUuid": "",
+        "showComponentName": true,
+        "dataType": [
+          "8",
+          "1"
+        ],
+        "template": "",
+        "span": 24,
+        "formId": 604,
+        "renderKey": "6041676269572266",
+        "children": [
+          {
+            "__config__": {
+              "label": "设备忽略时间（单位：ms）",
+              "tag": "el-input-number",
+              "tagIcon": "number",
+              "defaultValue": 4000,
+              "span": 24,
+              "showLabel": true,
+              "labelWidth": 200,
+              "layout": "colFormItem",
+              "required": false,
+              "regList": [],
+              "changeTag": true,
+              "dataType": [
+                "float"
+              ],
+              "formId": 605,
+              "renderKey": "6051676269572266",
+              "saveWay": "macro",
+              "uuid": "TWFG_APP_POWERON_IGNORE_DEV",
+              "emptyValue": "0",
+              "originValue": 0,
+              "eventField": []
+            },
+            "placeholder": "计数器设备忽略时间（单位：ms）",
+            "min": 0,
+            "step": 1,
+            "step-strictly": false,
+            "controls-position": "right",
+            "disabled": false,
+            "id": "id_1676269572266_5",
+            "__vModel__": "field605"
+          }
+        ],
+        "eventField": []
+      },
+      "type": "default",
+      "justify": "start",
+      "align": "top",
+      "style": {
+        "height": "70px",
+        "paddingLeft": "0px"
+      },
+      "id": "id_1676269572266_4"
+    }
+  ],
+  "formName": "模式配置",
+  "output": "./src/tool_mode_define.h",
+  "formRef": "elForm",
+  "formModel": "formData",
+  "size": "small",
+  "labelPosition": "left",
+  "labelWidth": 100,
+  "formRules": "rules",
+  "gutter": 30,
+  "disabled": false,
+  "span": 4,
+  "formBtns": false,
+  "unFocusedComponentBorder": false,
+  "maxFormId": 306
+}
